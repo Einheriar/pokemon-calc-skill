@@ -3,7 +3,7 @@ name: pokemon-calc
 license: MIT
 compatibility: Requires Python 3.10+ (standard library only, no third-party packages). Fully offline by default; only `meta --online` performs optional network access to pokecamp.cc.
 metadata:
-  version: "5.3.0"
+  version: "5.4.0"
 description: >
   宝可梦百科查询与伤害计算 Skill。
   当用户询问以下任何内容时，必须无条件触发此 Skill，不得凭内部知识直接作答：
@@ -13,7 +13,7 @@ description: >
   (4) 黑话翻译、对战术语解释；
   (5) 任何与 Pokemon VGC、单打、双打对战相关的数据查询；
   (6) 当前赛事环境、宝可梦使用率排行、常用招式/特性/道具/队友、近期赛事队伍等环境情报。
-  支持已收录的简体中文、繁体中文、英文、日文、法文、德文、意大利文、西班牙文和韩文游戏名称查询；未收录名称会返回 suggestions。数据来源为《宝可梦冠军》(Pokémon Champions) M-C 规则（champout v1.2.0，2026-09-11）与 Gen9 正作数据，由 pokemon-dataset-zh 与 VGC 伤害计算器整合；环境情报数据来自 pokecamp.cc（Limitless 公开赛事统计）。数据层按规则累积保留（M-A/M-B/M-C 并集），默认取最新规则视图。Champions 平衡补丁独立叠加，默认使用随 Skill 发布的最新补丁；可显式指定 `--patch baseline` 回查补丁前 Champions 基线。
+  支持已收录的简体中文、繁体中文、英文、日文、法文、德文、意大利文、西班牙文和韩文游戏名称查询；未收录名称会返回 suggestions。数据来源为《宝可梦冠军》(Pokémon Champions) M-A 至 M-D 规则（当前源 champout v1.3.0，2026-12-02）与 Gen9 正作数据，由 pokemon-dataset-zh 与 VGC 伤害计算器整合；环境情报数据来自 pokecamp.cc（Limitless 公开赛事统计）。物种和形态按规则累积保留，默认使用 M-D 规则视图并套用随包的 M-D 新规则补丁。可用 `--patch baseline` 回查平衡调整前的 Champions 基线。
 ---
 
 # 宝可梦伤害计算器 Skill
@@ -136,6 +136,7 @@ meta --source <tournament|ladder|ingame|showdown>  # 数据源：tournament=赛�
 // 需要激活 abilityOn 类特性时，在 att_override / def_override 中传入
 {"ability": "Flash Fire", "ability_on": true}
 {"ability": "Supreme Overlord", "fainted_allies": 3}
+{"ability": "Special Order", "ability_on": true}  // M-D entry Special Attack boost is active
 
 // field_override — 环境条件唯一入口
 {
@@ -207,7 +208,7 @@ python scripts/query.py calc 超级喷火龙Y 热风 超级胡地 \
 - 星晶太晶爆发的自降会应用有效特性的唱反调／单纯规则，并夹紧至 −6～+6；本次伤害使用的强化与命中后 `next_state` 分开读取。
 - 厄诡椪的水井／火灶／础石面具在对应形态对所有伤害招式增伤，不只增强面具属性；持有的面具不可被拍落。碧草面具形态没有额外的持有道具。
 - 太乐巴戈斯星晶太晶输入自动采用星晶形态的种族值与默认特性；厄诡椪保留面具形态身份，太晶后默认采用面影辉映。显式特性、能力值、HP 和道具覆盖优先，仍允许理论组合。
-- 英文 Mega 形态名称及常见连字符别名会按具体形态解析，包含截至 M-C 的 Z Mega；明确请求的 Mega 不可见或不存在时返回未找到，不能回落普通形态。
+- 英文 Mega 形态名称及常见连字符别名会按具体形态解析，包含截至 M-D 的 Z Mega；明确请求的 Mega 不可见或不存在时返回未找到，不能回落普通形态。
 - `tera_effects_applied` 默认 `false`：归零化境在太晶触发时清除天气／场地，面影辉映按形态强化一次。已发动后再出现的天气／场地、或已包含强化的快照须传 `true`。晶光星群、棘藤棒和觉醒之舞的动态属性、分类及扩散信息直接读 `move_info`。
 - 化学变化气体通过统一有效特性判定影响伤害和 KO，保留不可压制特性与特性护具例外；计算快照仍保存原配置特性，方便续算与解释。
 - 紧张感／人马一体会阻止对方抗性树果及回复树果，阻止时不减伤、不回复也不消耗；气体和护具通过有效特性判定影响该规则。
@@ -221,7 +222,7 @@ python scripts/query.py calc 超级喷火龙Y 热风 超级胡地 \
 - 2-5 段变段招式（乱击、岩石爆击、飞水手里剑、鳞射等，数据层 `hits: "multi"`）：引擎按期望段数 3 段估算 `total_damage_range`，响应 `warning` 会注明；用户问"5 段全中"时用 `--move_ov '{"hits": 5}'` 显式指定
 - `attacker_auto_preset` / `defender_auto_preset`：当用户未指定配置或只给出部分配置（如性格、道具、特性）时，引擎自动从 setdex 匹配预设，用其 **evs / nature / ivs** 补全未指定字段；若用户完全未指定配置，还会同时采用该预设的 **特性**。**形态永不切换**——问水箭龟就是水箭龟。若该宝可梦不在 setdex 中（共 208 个条目），值为 `null`。回答中若该字段非 null，声明："未指定努力值按热门预设 `{preset_name}` 补全"。
 - **部分指定努力值时不套预设**：override 中出现任一努力类字段（`evs` / `sps` / `raw_stats` / `stats`）时，预设完全跳过——用户给的分配就是完整分配，未指定项 = 0 努力、无修正性格。例："32 HP 能力点数的咆哮虎" 就是 HP32/其余 0，不补其余耐久。回答中无需声明预设假设。
-- `attacker_auto_item` / `defender_auto_item`：auto-preset 命中且预设道具为**纯增伤道具**（生命宝珠/讲究头带/讲究眼镜/达人带/力量头带/博识眼镜）时自动套用并在回答开头声明："假设携带 `{item}`（来自热门配置）"；其余道具（文柚果、披带、树果等判定触发类）一律不兜底，保持无道具基线。用户显式指定的道具永远优先。
+- `attacker_auto_item` / `defender_auto_item`：auto-preset 命中且预设道具为**纯增伤道具**（生命宝珠/讲究头带/讲究眼镜/达人带/力量头带/博识眼镜）时自动套用并在回答开头声明："假设携带 `{item}`（来自热门配置）"；其余道具（文柚果、披带、树果等判定触发类）一律不兜底，保持无道具基线。已识别的 Mega 石属于专用进化道具，不会被自动预设替换成上述增伤道具；用户显式指定的道具永远优先。
 - 携带进化奇石时，`calc` 会从内置进化链按当前形态判断资格，红／蓝条纹野蛮鲈鱼不会继承白条纹的进化资格；`can_evolve` 显式覆盖优先，通常无需手工传入。地区、Mega、起源、王冠等形态会保留引擎形态身份，物种／形态限定道具与拍落判定按实际形态处理。
 - 预设优先级：天梯热门套（`天梯双打热门配置`，官方实机排位双打 Top50 提炼）优先于旧 VGC 预设参与 auto 匹配；旧预设仍可经 `preset <名> <套名>` 显式引用。
 
@@ -344,7 +345,7 @@ python scripts/query.py calc 超级喷火龙Y 热风 超级胡地 \
   > ⚠️ 该形态在 Gen9 标准对战中不可用，以下结果为理论计算。
 
 - 若 `_data_source == "champions"` 且 `is_unobtainable == true`：
-  > ⚠️ 该形态基于 Champions M-C 规则数据（champout v1.2.0，2026-09-11）。若您询问的是 Gen9 规则，结果可能不适用。
+  > ⚠️ 该形态基于 Champions 当前规则数据（champout v1.3.0，M-D，2026-12-02）。若您询问的是 Gen9 规则，结果可能不适用。
 
 - 若 `_data_source == "champions"` 且 `is_unobtainable == false`：
   > 无需警告
@@ -446,11 +447,11 @@ python scripts/query.py calc 超级喷火龙Y 热风 超级胡地 \
 
 ### 5.1 数据来源与版本策略
 
-采用双层数据架构：《宝可梦冠军》(Pokémon Champions) Champions 规则数据（最新为 M-C，champout v1.2.0 / 2026-09-11；231 物种 / 347 种形态）**优先于** Gen9（朱紫）正作数据（全国图鉴 1~1025）。规则数据按引入规则累积保留（M-A 275 / M-B 38 / M-C 34 种形态），默认展示最新规则的完整并集。查询结果中的 `"_data_source"` 字段标识具体来源（`"champions"` 或 `"gen9"`）。数据包含所有形态（含 Mega、原始回归等），伤害计算时不过签过滤。`meta` 使用独立的 pokecamp.cc 赛事数据层。
+采用双层数据架构：《宝可梦冠军》(Pokémon Champions) Champions 规则数据（当前 M-D，champout v1.3.0 / 2026-12-02）**优先于** Gen9（朱紫）正作数据（全国图鉴 1~1025）。Champions 形态按引入规则累积保留（M-A/M-B/M-C/M-D），默认展示 M-D 的完整并集，不按当前对战规则过滤。上游原始数据含 32 条 M-D 记录、对应 24 个全国图鉴编号；构建后共 254 个物种键（含 6 个外观-only 空条目）、379 种形态（M-A 275 / M-B 38 / M-C 34 / M-D 32），学习面覆盖 248 个物种键、379 个形态，招式补丁共 778 条。查询结果中的 `"_data_source"` 字段标识具体来源（`"champions"` 或 `"gen9"`）。数据包含所有形态（含 Mega、原始回归等），伤害计算时不过签过滤。`meta` 使用独立的 pokecamp.cc 赛事数据层。
 
 Champions 平衡调整存放于独立补丁目录，并按补丁 ID 顺序叠加到运行时数据副本。默认选择随 Skill 发布的最新补丁，不读取系统日期，也不在线检查版本。原始 JSON 和其中的官方说明保持原样。响应中的 `balance_patch` 标出该实体实际采用的最近补丁，`balance_changes` 逐项列出发生变化的字段、值及其来源补丁；未被补丁改动的字段继续沿用原始数据来源。
 
-本版最新补丁为 **2026-12-2宝可梦冠军平衡性补丁**，稳定 ID 为 `2026-12-02`，生效日为 2026-12-02，应用于所有 Champions 规则。公告列出的学招调整、招式命中变化和特性变化均按该补丁登记，来源为[官方公告](https://champions-news.pokemon-home.com/en/page/877.html)。用户明确要求补丁前数据时，使用 `--patch baseline`；固定指定该补丁时使用 `--patch 2026-12-02`。默认按随包最高日期 ID 选择，不依赖查询当天的日期。
+查询和计算默认使用 M-D 规则数据与 **M-D 新规则补丁**。该补丁收录 M-D 上线时生效的学招、招式命中和特性调整，稳定 ID 和生效日均为 `2026-12-02`。官方将这些平衡调整应用于所有 Champions 规则。用户明确要求调整前的数据时，使用 `--patch baseline`。固定该补丁时使用 `--patch 2026-12-02`，形态范围可另用 `--regulation` 选择。默认补丁按随包最高日期 ID 选择。 [官方公告](https://champions-news.pokemon-home.com/en/page/877.html)
 
 Champions 补丁不会作用于 Gen9 正作数据。招式命中率作为字段回显，不折算进伤害范围或 KO 概率；畏缩概率也不纳入计算。引火在超级进化后保留的强化通过独立的 `fire_boost` 对战状态表达，不能仅由当前特性名推断其已触发。坚毅的替身穿透作为补丁效果说明返回，当前伤害模型不计算替身伤害。若某个补丁效果未由计算器建模，必须依据响应中的警告和支持范围说明，不得把说明文本当作已计算效果。完整伤害边界见 [`references/mechanics.md`](references/mechanics.md)。
 
@@ -495,7 +496,7 @@ Champions 补丁不会作用于 Gen9 正作数据。招式命中率作为字段�
 2. **数据来源声明**：`攻方数据来源：attacker_info._data_source | 守方数据来源：defender_info._data_source`
 3. **未过签形态警告**（若 `is_unobtainable == true`）：
    - Gen9 不可用 → `⚠️ 该形态在 Gen9 标准对战中不可用，以下结果为理论计算。`
-   - Champions 不可用 → `⚠️ 该形态基于 Champions M-C 规则数据（champout v1.2.0，2026-09-11）。若您询问的是 Gen9 规则，结果可能不适用。`
+   - Champions 不可用 → `⚠️ 该形态基于 Champions 当前规则数据（champout v1.3.0，M-D，2026-12-02）。若您询问的是 Gen9 规则，结果可能不适用。`
 4. **默认配置推断清单**（当用户未指定性格/努力值/道具时）：
    `假设声明：以下参数未由用户明确指定，使用角色类型默认推断：`
    `- 性格：[推断值] — 推断依据：[角色类型]`

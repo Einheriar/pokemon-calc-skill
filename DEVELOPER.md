@@ -75,6 +75,14 @@ pokemon-calc/
 
 维护名单或基础数据时，先用 `cache/build_speed_tiers_review.py` 重建审核 JSON，再运行独立数值／范围校验；通过后运行 `python cache/build_speed_tiers_data.py` 编译运行时文件，并跑 `python cache/test_speed_command.py`。完整数值、人工收集源表及 token 报告继续保留在维护仓库 `plans/`。新运行时只增加小型精选索引，不携带完整审核 JSON。
 
+## Champions M-D 规则及平衡补丁
+
+当前累积 Champions 规则为 M-A 至 M-D，规则身份、顺序和当前视图由 `data/regulation_manifest.json` 声明。M-D 源数据来自 champout v1.3.0（上游 commit `55b49cd`，2026-12-02）。该版本新增的上游原始数据为 32 条 M-D 记录，涉及 24 个全国图鉴编号。构建后为 254 个物种键（含 6 个外观-only 空条目）、379 种形态（M-A 275 / M-B 38 / M-C 34 / M-D 32）；学习面覆盖 248 个物种键及 379 种形态，招式补丁 778 条。
+
+`--regulation` 选择形态与学招的累积规则上限；`--patch` 选择独立的 Champions 平衡调整版本。二者互不替代。默认规则视图为 M-D，默认平衡补丁取随 Skill 打包的最新版本。M-D 规则数据不自动升级环境统计快照：赛事、官方实机天梯、Showdown 与速度参照仍须按各自文件标记 M-C，直至对应快照单独刷新。
+
+「M-D 新规则补丁」以生效日 `2026-12-02` 存为稳定 ID。查询和计算默认在 M-D 规则数据上叠加该补丁。`--patch baseline` 读取这批调整前的 Champions 数值，`--patch 2026-12-02` 固定选取该补丁。结果中的 `balance_patch` 与 `balance_changes` 标明实际修改字段和来源。
+
 ## 脚本 I/O 规范
 
 ### 1. query.py（主查询入口）
@@ -486,8 +494,9 @@ class DamageResult:
 | `data/name_index.json` | ~7500 | 自动生成 | 中英文名称双向索引（pokemon + moves + abilities + items）；items 段含日文键 1387 个（ja 解析复用）。与 items.json 同源不同职责：解析侧索引 vs 消费侧数据 |
 | `data/setdex.json` | 208 个物种键 / 314 预设（163,297 bytes） | `script_res/setdex_ncp-g9.js` + `cache/build_ladder_presets.py` | VGC 预设配置（性格、努力值、道具、特性、招式参考）。264 个旧预设保持不变；另有 50 个根据官方实机双打 Top50 推导的热门配置（来源日期 2026-11-16，取得全部 50 条单只详情，2026-11-17 构建）。Indeedee 与 Basculegion 的雄、雌形态分别建套；其余热门配置按来源形态记录。聚合字段不保证来自同一支完整队伍。 |
 | `data/aliases.json` | 2699 条（pokemon 1033 / moves 545 / abilities 293 / items 820 / natures 8） | 手工维护 + `cache/gen_rom_name_aliases.py` + zh-Hant/特性性格/招式旧名批次 | 输入容错别名（旧名→现行名、繁体、俗称）。守卫 `cache/check_aliases.py`；来源注记 `cache/alias_sources.md`。2026-09-13 name_audit Step 5 起：9 种宝可梦显示名更新为 2020 官方现行名（迭失棺/霸道熊猫/谜拟丘/狡小狐/猾大狐/电音婴/迭失板/多边兽２型/乙型），旧名转别名 |
-| `data/champions_pokemon_patch.json` 等 4 件 | pokemon 231 / moves 778 / learnset 231 物种（含各形态） | `cache/build_champions_patch.py`（champout/ ROM 数据） | Champions 补丁层（当前 M-C）：形态名与本库命名体系对齐（纯外观形态已按数值比对剔除）、每个形态带 `regulation` 引入规则标签（M-A/M-B/M-C）、learnset 为 `{stem: {form: [moves]}}` 嵌套结构（按形态隔离，231 物种全覆盖）。重建后必跑 `cache/check_champions_patch.py`；`cache/champions_build_report.json` 为构建报告 |
-| `data/regulation_manifest.json` | 3 条规则 + 数据源映射 | 手工维护 | 规则身份与顺序的唯一来源：`current`（当前规则）、`regulations[].order`（顺序）、`sources`（各数据源发布的规则）。运行时经 `scripts/regulations.py` 读取；新增/插入规则只改此文件 |
+| `data/champions_pokemon_patch.json` 等 4 件 | pokemon 254 个物种键（含 6 个外观-only 空条目）/ 379 种形态（M-A 275 / M-B 38 / M-C 34 / M-D 32）；learnset 248 个物种键 / 379 种形态；moves 778 条 | `cache/build_champions_patch.py`（champout/ ROM 数据） | Champions 规则层：形态名与本库命名体系对齐（纯外观形态按六维比对剔除）、每个形态带 `regulation` 引入规则标签（M-A/M-B/M-C/M-D）、learnset 为 `{stem: {form: [moves]}}` 嵌套结构（按形态隔离）。重建后必跑 `cache/check_champions_patch.py`；`cache/champions_build_report.json` 为构建报告 |
+| `data/regulation_manifest.json` | 4 条规则 + 数据源映射 | 手工维护 | 规则身份与顺序的唯一来源：`current`（当前规则）、`regulations[].order`（顺序）、`sources`（各数据源发布的规则）。当前规则为 M-D，已打包环境数据源映射仍按各快照自身的 M-C 标注。运行时经 `scripts/regulations.py` 读取；新增/插入规则只改此文件 |
+| `data/champions_balance_patches/*.json` | 按日期的独立平衡补丁 | 官方 Pokémon Champions 平衡公告 | 在原始数据副本上应用 Champions 专属数值／效果，不修改 Gen9 原始记录；默认使用随 Skill 发布的最新补丁，`--patch baseline` 可选择补丁前基线 |
 | `data/usage_stats.json` | 312 项 | pokecamp.cc（Limitless 赛事统计，M-C） | 环境使用率快照：2026-10-16 至 2026-11-16（1,255,789 bytes）；排名、胜率、Top 招式/特性/道具/性格/SP 分配/队友（由 `cache/build_usage_stats.py` 构建） |
 | `data/meta_teams.json` | 12 支 | pokecamp.cc（Limitless 赛事统计，M-C） | 前 12 支赛事队伍轻量快照（39,291 bytes）：全量索引不可用时的兜底（由 `cache/build_teams_pack.py` 从全量包派生） |
 | `data/teams_full.json.gz` | 6,469 支 / 134 场含队伍数据（来自 135 场赛事元数据） | pokecamp.cc（Limitless 赛事统计，M-C） | 全量赛事队伍内置包（gzip，1,021,818 bytes）：134 场中有队伍数据的赛事详情完整，缺失详情数为 0；含队伍明细与 EN→ZH 名称映射。首次查询派生本地 SQLite 索引（由 `cache/build_teams_pack.py` 构建） |
@@ -607,6 +616,17 @@ git push pokemon-calc pokemon-calc-branch:main
 ## 版本历史
 
 版本号与 git commit 历史一致。仅记录有真实意义的功能/修复变动，跳过纯临时存档与琐碎备份。
+
+### 5.4.0（2026-12-02）
+
+- 更新 Champions 累积规则模型至 M-D，并从 champout v1.3.0（`55b49cd`）导入本规则新增形态及学习面。上游原始数据含 32 条 M-D 记录、24 个全国图鉴编号；生成补丁的最终记录数和构建报告统计见当天 `CHANGELOG_2026-12-02.md`。
+- 保持已打包的赛事 usage / teams、官方实机天梯、Showdown 月报和 574 条精选速度参照为 M-C 快照。
+- M-D 形态数据与「M-D 新规则补丁」在本版默认共同生效。`--patch baseline` 可回查这批平衡调整前的 Champions 数据，补丁来源通过 `balance_patch` 和 `balance_changes` 返回。
+- 验证结果以当天变更记录为准。
+
+### 5.3.0（2026-11-20）
+
+- 增补法语、德语、意大利语、西班牙语和韩语的游戏名称，`lookup` / `calc` 支持地区显示名称和按输入语言消歧；Skill 可在不确定回答语言时统一用简体中文。完整范围和验证见维护仓库 `CHANGELOG_2026-11-20.md`。
 
 ### 5.2.1（2026-11-19）
 

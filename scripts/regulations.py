@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Single source of truth for Pokémon Champions regulation identity/order.
 
-A regulation ("M-A" / "M-B" / "M-C") is carried in data as a *string identity*
+A regulation (such as "M-D") is carried in data as a *string identity*
 (for example each Champions patch form is tagged with the regulation that
 introduced it). The *ordering* of those identities, the current regulation, and
 which regulation each data source currently publishes live only in
@@ -24,11 +24,12 @@ MANIFEST_NAME = "regulation_manifest.json"
 # sync with data/regulation_manifest.json; the file is authoritative.
 _FALLBACK = {
     "schema_version": 1,
-    "current": "M-C",
+    "current": "M-D",
     "regulations": [
         {"id": "M-A", "order": 10},
         {"id": "M-B", "order": 20},
         {"id": "M-C", "order": 30},
+        {"id": "M-D", "order": 40},
     ],
     "sources": {"tournament": "M-C", "ingame": "M-C", "showdown": "M-C"},
 }

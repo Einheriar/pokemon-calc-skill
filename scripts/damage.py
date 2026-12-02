@@ -1470,6 +1470,12 @@ def _calculate_damage_core(
     original_abilities = (attacker.ability, defender.ability)
     attacker.ability = effective_ability(attacker, field)
     defender.ability = effective_ability(defender, field)
+    for pokemon in (attacker, defender):
+        if pokemon.ability == "Special Order" and pokemon.ability_on:
+            stat = "sp_attack"
+            stage = min(6, pokemon.boosts.get(stat, 0) + 1)
+            pokemon.boosts[stat] = stage
+            pokemon.stats[stat] = get_modified_stat(pokemon.raw_stats.get(stat, 0), stage)
     calculation_field = copy(field)
     calculation_field.weather = effective_weather(attacker, defender, field, move_user=False)
     try:

@@ -1355,14 +1355,30 @@
   "name_ja": "こだわりハチマキ",
   "name_en": "Choice Band",
   "effect": "携带后，物理攻击提升50%，但只能使用上场后使出的第一个招式",
-  "category": "讲究道具"
+  "category": "讲究道具",
+  "localized_names": {
+   "fr": "Bandeau Choix",
+   "de": "Wahlband",
+   "it": "Bendascelta",
+   "es-ES": "Cinta Elección",
+   "es-419": "Cinta Elección",
+   "ko": "구애머리띠"
+  }
  },
  "Choice Specs": {
   "name_zh": "讲究眼镜",
   "name_ja": "こだわりメガネ",
   "name_en": "Choice Specs",
   "effect": "携带后，特殊攻击提升50%，但只能使用上场后使出的第一个招式",
-  "category": "讲究道具"
+  "category": "讲究道具",
+  "localized_names": {
+   "fr": "Lunettes Choix",
+   "de": "Wahlbrille",
+   "it": "Lentiscelta",
+   "es-ES": "Gafas Elección",
+   "es-419": "Lentes Elección",
+   "ko": "구애안경"
+  }
  },
  "Choice Scarf": {
   "name_zh": "讲究围巾",
@@ -1716,12 +1732,28 @@
  "Toxic Orb": {
   "name_zh": "剧毒宝珠",
   "name_ja": "どくどくだま",
-  "name_en": "Toxic Orb"
+  "name_en": "Toxic Orb",
+  "localized_names": {
+   "fr": "Orbe Toxique",
+   "de": "Toxik-Orb",
+   "it": "Tossicsfera",
+   "es-ES": "Toxisfera",
+   "es-419": "Toxiesfera",
+   "ko": "맹독구슬"
+  }
  },
  "Flame Orb": {
   "name_zh": "火焰宝珠",
   "name_ja": "かえんだま",
-  "name_en": "Flame Orb"
+  "name_en": "Flame Orb",
+  "localized_names": {
+   "fr": "Orbe Flamme",
+   "de": "Heiß-Orb",
+   "it": "Fiammosfera",
+   "es-ES": "Llamasfera",
+   "es-419": "Llamaesfera",
+   "ko": "화염구슬"
+  }
  },
  "Focus Sash": {
   "name_zh": "气势披带",
@@ -2132,7 +2164,15 @@
   "name_ja": "じゃくてんほけん",
   "name_en": "Weakness Policy",
   "effect": "携带后，受到效果拔群攻击时，攻击和特殊攻击提升",
-  "category": "强化道具"
+  "category": "强化道具",
+  "localized_names": {
+   "fr": "Vulné-Assurance",
+   "de": "Schwächenschutz",
+   "it": "Vulneropolizza",
+   "es-ES": "Seguro de Debilidad",
+   "es-419": "Seguro de Debilidad",
+   "ko": "약점보험"
+  }
  },
  "Blunder Policy": {
   "name_zh": "打空保险",
@@ -2144,7 +2184,15 @@
   "name_ja": "とつげきチョッキ",
   "name_en": "Assault Vest",
   "effect": "携带后，特殊防御提升50%，但无法使用变化招式",
-  "category": "防御道具"
+  "category": "防御道具",
+  "localized_names": {
+   "fr": "Veste de Combat",
+   "de": "Offensivweste",
+   "it": "Corpetto assalto",
+   "es-ES": "Chaleco Asalto",
+   "es-419": "Chaleco Asalto",
+   "ko": "돌격조끼"
+  }
  },
  "Whipped Dream": {
   "name_zh": "泡沫奶油",
@@ -2171,7 +2219,15 @@
  "Adrenaline Orb": {
   "name_zh": "胆怯球",
   "name_ja": "ビビリだま",
-  "name_en": "Adrenaline Orb"
+  "name_en": "Adrenaline Orb",
+  "localized_names": {
+   "fr": "Orbe Frousse",
+   "de": "Zitter-Orb",
+   "it": "Fifasfera",
+   "es-ES": "Nerviosfera",
+   "es-419": "Nervioesfera",
+   "ko": "주눅구슬"
+  }
  },
  "Terrain Extender": {
   "name_zh": "大地膜",
@@ -2439,7 +2495,15 @@
  "Mirror Herb": {
   "name_zh": "模仿香草",
   "name_ja": "ものまねハーブ",
-  "name_en": "Mirror Herb"
+  "name_en": "Mirror Herb",
+  "localized_names": {
+   "fr": "Feuille Copieuse",
+   "de": "Kopierkraut",
+   "it": "Foglia carbone",
+   "es-ES": "Hierba Copia",
+   "es-419": "Hierba Copia",
+   "ko": "흉내허브"
+  }
  },
  "Punching Glove": {
   "name_zh": "拳击手套",
@@ -4336,12 +4400,28 @@
  "Latiasite": {
   "name_zh": "拉帝亚斯进化石",
   "name_ja": "ラティアスナイト",
-  "name_en": "Latiasite"
+  "name_en": "Latiasite",
+  "localized_names": {
+   "fr": "Latiasite",
+   "de": "Latiasnit",
+   "it": "Latiasite",
+   "es-ES": "Latiasita",
+   "es-419": "Latiasita",
+   "ko": "라티아스나이트"
+  }
  },
  "Latiosite": {
   "name_zh": "拉帝欧斯进化石",
   "name_ja": "ラティオスナイト",
-  "name_en": "Latiosite"
+  "name_en": "Latiosite",
+  "localized_names": {
+   "fr": "Latiosite",
+   "de": "Latiosnit",
+   "it": "Latiosite",
+   "es-ES": "Latiosita",
+   "es-419": "Latiosita",
+   "ko": "라티오스나이트"
+  }
  },
  "Lopunnite": {
   "name_zh": "长耳兔进化石",
@@ -8254,5 +8334,35 @@
   "name_zh": "捕捉碰碰",
   "name_ja": "つかまえポン",
   "name_en": "Roto Catch"
+ },
+ "Heatranite": {
+  "name_zh": "席多蓝恩进化石",
+  "name_ja": "ヒードラナイト",
+  "name_en": "Heatranite",
+  "effect": "持有后可以让席多蓝恩进行超级进化。",
+  "category": "形态专属道具",
+  "localized_names": {
+   "fr": "Heatranite",
+   "de": "Heatranit",
+   "it": "Heatranite",
+   "es-ES": "Heatranita",
+   "es-419": "Heatranita",
+   "ko": "히드런나이트"
+  }
+ },
+ "Tatsugirinite": {
+  "name_zh": "米立龙进化石",
+  "name_ja": "シャリタツナイト",
+  "name_en": "Tatsugirinite",
+  "effect": "持有后可以让米立龙进行超级进化。",
+  "category": "形态专属道具",
+  "localized_names": {
+   "fr": "Nigirigonite",
+   "de": "Nigiraginit",
+   "it": "Tatsugirite",
+   "es-ES": "Tatsugirita",
+   "es-419": "Tatsugirita",
+   "ko": "싸리용나이트"
+  }
  }
 }

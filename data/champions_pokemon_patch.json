@@ -3693,6 +3693,71 @@
       }
     ]
   },
+  "0326-噗噗猪": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "噗噗猪",
+        "types": [
+          "超能力"
+        ],
+        "abilities": [
+          "厚脂肪",
+          "我行我素",
+          "贪吃鬼"
+        ],
+        "weight": 71.5,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "噗噗猪",
+        "data": {
+          "hp": 80,
+          "attack": 45,
+          "defense": 65,
+          "sp_attack": 90,
+          "sp_defense": 110,
+          "speed": 80
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0330-沙漠蜻蜓": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "沙漠蜻蜓",
+        "types": [
+          "地面",
+          "龙"
+        ],
+        "abilities": [
+          "飘浮",
+          "飘浮",
+          "飘浮"
+        ],
+        "weight": 82.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "沙漠蜻蜓",
+        "data": {
+          "hp": 80,
+          "attack": 100,
+          "defense": 80,
+          "sp_attack": 80,
+          "sp_defense": 80,
+          "speed": 100
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
   "0334-七夕青鸟": {
     "_data_source": "champions",
     "forms": [
@@ -3757,6 +3822,70 @@
           "speed": 80
         },
         "regulation": "M-A"
+      }
+    ]
+  },
+  "0335-猫鼬斩": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "猫鼬斩",
+        "types": [
+          "一般"
+        ],
+        "abilities": [
+          "免疫",
+          "免疫",
+          "中毒激升"
+        ],
+        "weight": 40.3,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "猫鼬斩",
+        "data": {
+          "hp": 73,
+          "attack": 115,
+          "defense": 60,
+          "sp_attack": 60,
+          "sp_defense": 60,
+          "speed": 90
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0336-饭匙蛇": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "饭匙蛇",
+        "types": [
+          "毒"
+        ],
+        "abilities": [
+          "蜕皮",
+          "蜕皮",
+          "穿透"
+        ],
+        "weight": 52.5,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "饭匙蛇",
+        "data": {
+          "hp": 73,
+          "attack": 100,
+          "defense": 60,
+          "sp_attack": 100,
+          "sp_defense": 60,
+          "speed": 65
+        },
+        "regulation": "M-D"
       }
     ]
   },
@@ -3896,6 +4025,38 @@
           "speed": 70
         },
         "regulation": "M-A"
+      }
+    ]
+  },
+  "0352-变隐龙": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "变隐龙",
+        "types": [
+          "一般"
+        ],
+        "abilities": [
+          "变色",
+          "变色",
+          "变幻自如"
+        ],
+        "weight": 22.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "变隐龙",
+        "data": {
+          "hp": 60,
+          "attack": 90,
+          "defense": 70,
+          "sp_attack": 60,
+          "sp_defense": 120,
+          "speed": 40
+        },
+        "regulation": "M-D"
       }
     ]
   },
@@ -4325,6 +4486,236 @@
           "speed": 110
         },
         "regulation": "M-B"
+      }
+    ]
+  },
+  "0377-雷吉洛克": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "雷吉洛克",
+        "types": [
+          "岩石"
+        ],
+        "abilities": [
+          "恒净之躯",
+          "恒净之躯",
+          "结实"
+        ],
+        "weight": 230.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "雷吉洛克",
+        "data": {
+          "hp": 80,
+          "attack": 100,
+          "defense": 200,
+          "sp_attack": 50,
+          "sp_defense": 100,
+          "speed": 50
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0378-雷吉艾斯": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "雷吉艾斯",
+        "types": [
+          "冰"
+        ],
+        "abilities": [
+          "恒净之躯",
+          "恒净之躯",
+          "冰冻之躯"
+        ],
+        "weight": 175.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "雷吉艾斯",
+        "data": {
+          "hp": 80,
+          "attack": 50,
+          "defense": 100,
+          "sp_attack": 100,
+          "sp_defense": 200,
+          "speed": 50
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0379-雷吉斯奇鲁": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "雷吉斯奇鲁",
+        "types": [
+          "钢"
+        ],
+        "abilities": [
+          "恒净之躯",
+          "恒净之躯",
+          "轻金属"
+        ],
+        "weight": 205.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "雷吉斯奇鲁",
+        "data": {
+          "hp": 80,
+          "attack": 75,
+          "defense": 150,
+          "sp_attack": 75,
+          "sp_defense": 150,
+          "speed": 50
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0380-拉帝亚斯": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "拉帝亚斯",
+        "types": [
+          "龙",
+          "超能力"
+        ],
+        "abilities": [
+          "飘浮",
+          "飘浮",
+          "飘浮"
+        ],
+        "weight": 40.0,
+        "regulation": "M-D"
+      },
+      {
+        "name": "超级拉帝亚斯",
+        "types": [
+          "龙",
+          "超能力"
+        ],
+        "abilities": [
+          "飘浮",
+          "飘浮",
+          "飘浮"
+        ],
+        "weight": 52.0,
+        "regulation": "M-D",
+        "localized_names": {
+          "fr": "Méga-Latias",
+          "de": "Mega-Latias",
+          "it": "MegaLatias",
+          "es-ES": "Mega-Latias",
+          "es-419": "Mega-Latias",
+          "ko": "메가라티아스"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "form": "拉帝亚斯",
+        "data": {
+          "hp": 80,
+          "attack": 80,
+          "defense": 90,
+          "sp_attack": 110,
+          "sp_defense": 130,
+          "speed": 110
+        },
+        "regulation": "M-D"
+      },
+      {
+        "form": "超级拉帝亚斯",
+        "data": {
+          "hp": 80,
+          "attack": 100,
+          "defense": 120,
+          "sp_attack": 140,
+          "sp_defense": 150,
+          "speed": 110
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0381-拉帝欧斯": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "拉帝欧斯",
+        "types": [
+          "龙",
+          "超能力"
+        ],
+        "abilities": [
+          "飘浮",
+          "飘浮",
+          "飘浮"
+        ],
+        "weight": 60.0,
+        "regulation": "M-D"
+      },
+      {
+        "name": "超级拉帝欧斯",
+        "types": [
+          "龙",
+          "超能力"
+        ],
+        "abilities": [
+          "飘浮",
+          "飘浮",
+          "飘浮"
+        ],
+        "weight": 70.0,
+        "regulation": "M-D",
+        "localized_names": {
+          "fr": "Méga-Latios",
+          "de": "Mega-Latios",
+          "it": "MegaLatios",
+          "es-ES": "Mega-Latios",
+          "es-419": "Mega-Latios",
+          "ko": "메가라티오스"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "form": "拉帝欧斯",
+        "data": {
+          "hp": 80,
+          "attack": 90,
+          "defense": 80,
+          "sp_attack": 130,
+          "sp_defense": 110,
+          "speed": 110
+        },
+        "regulation": "M-D"
+      },
+      {
+        "form": "超级拉帝欧斯",
+        "data": {
+          "hp": 80,
+          "attack": 130,
+          "defense": 100,
+          "sp_attack": 160,
+          "sp_defense": 120,
+          "speed": 110
+        },
+        "regulation": "M-D"
       }
     ]
   },
@@ -5252,6 +5643,38 @@
       }
     ]
   },
+  "0474-多边兽Ｚ": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "多边兽乙型",
+        "types": [
+          "一般"
+        ],
+        "abilities": [
+          "适应力",
+          "下载",
+          "分析"
+        ],
+        "weight": 34.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "多边兽乙型",
+        "data": {
+          "hp": 85,
+          "attack": 80,
+          "defense": 70,
+          "sp_attack": 135,
+          "sp_defense": 75,
+          "speed": 90
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
   "0475-艾路雷朵": {
     "_data_source": "champions",
     "forms": [
@@ -5546,6 +5969,105 @@
           "speed": 86
         },
         "regulation": "M-A"
+      }
+    ]
+  },
+  "0485-席多蓝恩": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "席多蓝恩",
+        "types": [
+          "火",
+          "钢"
+        ],
+        "abilities": [
+          "引火",
+          "引火",
+          "火焰之躯"
+        ],
+        "weight": 430.0,
+        "regulation": "M-D"
+      },
+      {
+        "name": "超级席多蓝恩",
+        "types": [
+          "火",
+          "钢"
+        ],
+        "abilities": [
+          "遇水凝固",
+          "遇水凝固",
+          "遇水凝固"
+        ],
+        "weight": 570.0,
+        "regulation": "M-D",
+        "localized_names": {
+          "fr": "Méga-Heatran",
+          "de": "Mega-Heatran",
+          "it": "MegaHeatran",
+          "es-ES": "Mega-Heatran",
+          "es-419": "Mega-Heatran",
+          "ko": "메가히드런"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "form": "席多蓝恩",
+        "data": {
+          "hp": 91,
+          "attack": 90,
+          "defense": 106,
+          "sp_attack": 130,
+          "sp_defense": 106,
+          "speed": 77
+        },
+        "regulation": "M-D"
+      },
+      {
+        "form": "超级席多蓝恩",
+        "data": {
+          "hp": 91,
+          "attack": 120,
+          "defense": 106,
+          "sp_attack": 175,
+          "sp_defense": 141,
+          "speed": 67
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0486-雷吉奇卡斯": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "雷吉奇卡斯",
+        "types": [
+          "一般"
+        ],
+        "abilities": [
+          "慢启动",
+          "慢启动",
+          "慢启动"
+        ],
+        "weight": 420.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "雷吉奇卡斯",
+        "data": {
+          "hp": 110,
+          "attack": 160,
+          "defense": 110,
+          "sp_attack": 80,
+          "sp_defense": 110,
+          "speed": 100
+        },
+        "regulation": "M-D"
       }
     ]
   },
@@ -6646,6 +7168,38 @@
       }
     ]
   },
+  "0615-几何雪花": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "几何雪花",
+        "types": [
+          "冰"
+        ],
+        "abilities": [
+          "飘浮",
+          "飘浮",
+          "飘浮"
+        ],
+        "weight": 148.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "几何雪花",
+        "data": {
+          "hp": 80,
+          "attack": 50,
+          "defense": 50,
+          "sp_attack": 95,
+          "sp_defense": 135,
+          "speed": 105
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
   "0618-泥巴鱼": {
     "_data_source": "champions",
     "forms": [
@@ -6838,6 +7392,105 @@
       }
     ]
   },
+  "0638-勾帕路翁": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "勾帕路翁",
+        "types": [
+          "钢",
+          "格斗"
+        ],
+        "abilities": [
+          "正义之心",
+          "正义之心",
+          "正义之心"
+        ],
+        "weight": 250.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "勾帕路翁",
+        "data": {
+          "hp": 91,
+          "attack": 90,
+          "defense": 129,
+          "sp_attack": 90,
+          "sp_defense": 72,
+          "speed": 108
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0639-代拉基翁": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "代拉基翁",
+        "types": [
+          "岩石",
+          "格斗"
+        ],
+        "abilities": [
+          "正义之心",
+          "正义之心",
+          "正义之心"
+        ],
+        "weight": 260.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "代拉基翁",
+        "data": {
+          "hp": 91,
+          "attack": 129,
+          "defense": 90,
+          "sp_attack": 72,
+          "sp_defense": 90,
+          "speed": 108
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0640-毕力吉翁": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "毕力吉翁",
+        "types": [
+          "草",
+          "格斗"
+        ],
+        "abilities": [
+          "正义之心",
+          "正义之心",
+          "正义之心"
+        ],
+        "weight": 200.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "毕力吉翁",
+        "data": {
+          "hp": 91,
+          "attack": 90,
+          "defense": 72,
+          "sp_attack": 90,
+          "sp_defense": 129,
+          "speed": 108
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
   "0652-布里卡隆": {
     "_data_source": "champions",
     "forms": [
@@ -6990,6 +7643,29 @@
         "regulation": "M-A"
       },
       {
+        "name": "牵绊变身甲贺忍蛙",
+        "types": [
+          "水",
+          "恶"
+        ],
+        "abilities": [
+          "牵绊变身",
+          "牵绊变身",
+          "牵绊变身"
+        ],
+        "weight": 40.0,
+        "regulation": "M-D",
+        "name_en": "Battle Bond Greninja",
+        "localized_names": {
+          "fr": "Amphinobi Synergie",
+          "de": "Quajutsu Freundschaftsakt",
+          "it": "Greninja Morfosintonia",
+          "es-ES": "Greninja Fuerte Afecto",
+          "es-419": "Greninja Fuerte Afecto",
+          "ko": "개굴닌자 유대변화"
+        }
+      },
+      {
         "name": "超级甲贺忍蛙",
         "types": [
           "水",
@@ -7024,6 +7700,18 @@
           "speed": 122
         },
         "regulation": "M-A"
+      },
+      {
+        "form": "牵绊变身甲贺忍蛙",
+        "data": {
+          "hp": 72,
+          "attack": 95,
+          "defense": 67,
+          "sp_attack": 103,
+          "sp_defense": 71,
+          "speed": 122
+        },
+        "regulation": "M-D"
       },
       {
         "form": "超级甲贺忍蛙",
@@ -9877,6 +10565,70 @@
       }
     ]
   },
+  "0894-雷吉艾勒奇": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "雷吉艾勒奇",
+        "types": [
+          "电"
+        ],
+        "abilities": [
+          "电晶体",
+          "电晶体",
+          "电晶体"
+        ],
+        "weight": 145.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "雷吉艾勒奇",
+        "data": {
+          "hp": 80,
+          "attack": 100,
+          "defense": 50,
+          "sp_attack": 100,
+          "sp_defense": 50,
+          "speed": 200
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0895-雷吉铎拉戈": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "雷吉铎拉戈",
+        "types": [
+          "龙"
+        ],
+        "abilities": [
+          "龙颚",
+          "龙颚",
+          "龙颚"
+        ],
+        "weight": 200.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "雷吉铎拉戈",
+        "data": {
+          "hp": 200,
+          "attack": 100,
+          "defense": 50,
+          "sp_attack": 100,
+          "sp_defense": 50,
+          "speed": 80
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
   "0899-诡角鹿": {
     "_data_source": "champions",
     "forms": [
@@ -10563,6 +11315,39 @@
       }
     ]
   },
+  "0945-涂标客": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "涂标客",
+        "types": [
+          "毒",
+          "一般"
+        ],
+        "abilities": [
+          "轻装",
+          "毒手",
+          "恶作剧之心"
+        ],
+        "weight": 27.2,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "涂标客",
+        "data": {
+          "hp": 63,
+          "attack": 95,
+          "defense": 65,
+          "sp_attack": 80,
+          "sp_defense": 72,
+          "speed": 110
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
   "0952-狠辣椒": {
     "_data_source": "champions",
     "forms": [
@@ -10880,6 +11665,248 @@
           "speed": 68
         },
         "regulation": "M-B"
+      }
+    ]
+  },
+  "0973-缠红鹤": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "缠红鹤",
+        "types": [
+          "飞行",
+          "格斗"
+        ],
+        "abilities": [
+          "胆量",
+          "蹒跚",
+          "同台共演"
+        ],
+        "weight": 37.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "缠红鹤",
+        "data": {
+          "hp": 82,
+          "attack": 115,
+          "defense": 74,
+          "sp_attack": 75,
+          "sp_defense": 64,
+          "speed": 90
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0977-吃吼霸": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "吃吼霸",
+        "types": [
+          "水"
+        ],
+        "abilities": [
+          "纯朴",
+          "迟钝",
+          "水幕"
+        ],
+        "weight": 220.0,
+        "regulation": "M-D"
+      }
+    ],
+    "stats": [
+      {
+        "form": "吃吼霸",
+        "data": {
+          "hp": 150,
+          "attack": 100,
+          "defense": 115,
+          "sp_attack": 65,
+          "sp_defense": 65,
+          "speed": 35
+        },
+        "regulation": "M-D"
+      }
+    ]
+  },
+  "0978-米立龙": {
+    "_data_source": "champions",
+    "forms": [
+      {
+        "name": "上弓姿势",
+        "types": [
+          "龙",
+          "水"
+        ],
+        "abilities": [
+          "发号施令",
+          "发号施令",
+          "引水"
+        ],
+        "weight": 8.0,
+        "regulation": "M-D"
+      },
+      {
+        "name": "下垂姿势",
+        "types": [
+          "龙",
+          "水"
+        ],
+        "abilities": [
+          "发号施令",
+          "发号施令",
+          "引水"
+        ],
+        "weight": 8.0,
+        "regulation": "M-D"
+      },
+      {
+        "name": "平挺姿势",
+        "types": [
+          "龙",
+          "水"
+        ],
+        "abilities": [
+          "发号施令",
+          "发号施令",
+          "引水"
+        ],
+        "weight": 8.0,
+        "regulation": "M-D"
+      },
+      {
+        "name": "超级米立龙（上弓姿势）",
+        "types": [
+          "龙",
+          "水"
+        ],
+        "abilities": [
+          "特级",
+          "特级",
+          "特级"
+        ],
+        "weight": 24.0,
+        "regulation": "M-D",
+        "name_en": "Mega Tatsugiri",
+        "aliases": [
+          "超级米立龙"
+        ],
+        "localized_names": {
+          "fr": "Méga-Nigirigon",
+          "de": "Mega-Nigiragi",
+          "it": "MegaTatsugiri",
+          "es-ES": "Mega-Tatsugiri",
+          "es-419": "Mega-Tatsugiri",
+          "ko": "메가싸리용"
+        }
+      },
+      {
+        "name": "超级米立龙（下垂姿势）",
+        "types": [
+          "龙",
+          "水"
+        ],
+        "abilities": [
+          "特级",
+          "特级",
+          "特级"
+        ],
+        "weight": 24.0,
+        "regulation": "M-D",
+        "name_en": "Mega Tatsugiri (Droopy Form)"
+      },
+      {
+        "name": "超级米立龙（平挺姿势）",
+        "types": [
+          "龙",
+          "水"
+        ],
+        "abilities": [
+          "特级",
+          "特级",
+          "特级"
+        ],
+        "weight": 24.0,
+        "regulation": "M-D",
+        "name_en": "Mega Tatsugiri (Stretchy Form)"
+      }
+    ],
+    "stats": [
+      {
+        "form": "上弓姿势",
+        "data": {
+          "hp": 68,
+          "attack": 50,
+          "defense": 60,
+          "sp_attack": 120,
+          "sp_defense": 95,
+          "speed": 82
+        },
+        "regulation": "M-D"
+      },
+      {
+        "form": "下垂姿势",
+        "data": {
+          "hp": 68,
+          "attack": 50,
+          "defense": 60,
+          "sp_attack": 120,
+          "sp_defense": 95,
+          "speed": 82
+        },
+        "regulation": "M-D"
+      },
+      {
+        "form": "平挺姿势",
+        "data": {
+          "hp": 68,
+          "attack": 50,
+          "defense": 60,
+          "sp_attack": 120,
+          "sp_defense": 95,
+          "speed": 82
+        },
+        "regulation": "M-D"
+      },
+      {
+        "form": "超级米立龙（上弓姿势）",
+        "data": {
+          "hp": 68,
+          "attack": 65,
+          "defense": 90,
+          "sp_attack": 135,
+          "sp_defense": 125,
+          "speed": 92
+        },
+        "regulation": "M-D"
+      },
+      {
+        "form": "超级米立龙（下垂姿势）",
+        "data": {
+          "hp": 68,
+          "attack": 65,
+          "defense": 90,
+          "sp_attack": 135,
+          "sp_defense": 125,
+          "speed": 92
+        },
+        "regulation": "M-D"
+      },
+      {
+        "form": "超级米立龙（平挺姿势）",
+        "data": {
+          "hp": 68,
+          "attack": 65,
+          "defense": 90,
+          "sp_attack": 135,
+          "sp_defense": 125,
+          "speed": 92
+        },
+        "regulation": "M-D"
       }
     ]
   },

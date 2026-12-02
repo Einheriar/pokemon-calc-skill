@@ -162,10 +162,8 @@ def load_data() -> None:
     _items_data = _load_json("items.json")
     # Merge Champions name_index patch
     patches = _load_champions_patches()
-    if patches and "name_index" in patches:
-        for category in ("pokemon", "moves"):
-            if category in _index_data and category in patches["name_index"]:
-                _index_data[category].update(patches["name_index"][category])
+    for category, names in patches.get("name_index", {}).items():
+        _index_data.setdefault(category, {}).update(names)
 
     # Some Mega form names are present in the bundled Pokémon data but absent
     # from the hand-maintained form index. Add their canonical English form
@@ -490,7 +488,10 @@ def _load_champions_patches() -> dict[str, Any]:
     global _champions_patches
     if _champions_patches is not None:
         return _champions_patches
-    patches = {"pokemon": {}, "moves": {}, "learnset": {}, "name_index": {"pokemon": {}, "moves": {}}}
+    patches = {
+        "pokemon": {}, "moves": {}, "learnset": {},
+        "name_index": {"pokemon": {}, "pokemon_forms": {}, "moves": {}},
+    }
     patch_files = {
         "pokemon": "champions_pokemon_patch.json",
         "moves": "champions_moves_patch.json",
@@ -505,8 +506,8 @@ def _load_champions_patches() -> dict[str, Any]:
                 with open(path, "r", encoding="utf-8") as f:
                     data = json.load(f)
                 if key == "name_index":
-                    patches["name_index"]["pokemon"].update(data.get("pokemon", {}))
-                    patches["name_index"]["moves"].update(data.get("moves", {}))
+                    for category, names in patches["name_index"].items():
+                        names.update(data.get(category, {}))
                 else:
                     # Metadata keys (leading underscore) carry the schema version
                     # and are not data entries.
@@ -778,7 +779,8 @@ def _score_preset(preset_config: dict[str, Any], user_override: dict[str, Any]) 
 
 
 def _apply_auto_preset_to_override(override: dict[str, Any], pokemon_en: str,
-                                  gender_form: str | None = None) -> tuple[dict[str, Any], str | None, str | None]:
+                                  gender_form: str | None = None, *,
+                                  allow_item: bool = True) -> tuple[dict[str, Any], str | None, str | None]:
     """Auto-match best preset from setdex for the given pokemon.
 
     Preset priority tiers first: only presets at the highest ``priority`` value
@@ -866,7 +868,7 @@ def _apply_auto_preset_to_override(override: dict[str, Any], pokemon_en: str,
     # (recovery berries, sashes, conditional items) keeps the no-item baseline.
     auto_item: str | None = None
     preset_item = preset_config.get("item")
-    if preset_item and "item" not in override and "item_zh" not in override \
+    if allow_item and preset_item and "item" not in override and "item_zh" not in override \
             and preset_item in _AUTO_ITEM_WHITELIST:
         override["item"] = preset_item
         auto_item = preset_item
@@ -903,6 +905,19 @@ def _apply_champions_pokemon_patch(stem: str, data: dict[str, Any]) -> dict[str,
     if not patches or stem not in patches.get("pokemon", {}):
         return data
     patch = patches["pokemon"][stem]
+    patch_forms = patch.get("forms", [])
+    if _regulation_cap is not None and patch_forms and not any(map(_visible_form, patch_forms)):
+        # Keep the main-series species available for theoretical calculations,
+        # while honoring the cap for its explicitly tagged Mega forms.
+        hidden_megas = {form["name"] for form in patch_forms
+                        if form.get("name", "").startswith(("超级", "原始"))}
+        if not hidden_megas:
+            return data
+        return {
+            **data,
+            "forms": [form for form in data.get("forms", []) if form.get("name") not in hidden_megas],
+            "stats": [stat for stat in data.get("stats", []) if stat.get("form") not in hidden_megas],
+        }
     # Deep copy to avoid mutating original
     merged = json.loads(json.dumps(data))
     # Regulation tag per form, so the cumulative cap can also hide base-data
@@ -954,7 +969,8 @@ def _apply_champions_pokemon_patch(stem: str, data: dict[str, Any]) -> dict[str,
     # (_make_pokemon_from_data) matches stats by form name first, so appended
     # form-labelled entries take precedence over the generation ones.
     if "stats" in patch:
-        orig_stats = merged.get("stats", [])
+        hidden_stats = {form["name"] for form in patch_forms if form.get("name") and not _visible_form(form)}
+        orig_stats = [stat for stat in merged.get("stats", []) if stat.get("form") not in hidden_stats]
         stats_by_label: dict[str, int] = {}
         for idx, s in enumerate(orig_stats):
             lbl = s.get("form", "")
@@ -1007,7 +1023,7 @@ def _find_form_index(name: str, data: dict[str, Any]) -> int:
     # Direct match against any form name
     for idx, form in enumerate(forms):
         form_name = form.get("name", "")
-        if form_name and name == form_name:
+        if form_name and (name == form_name or name in form.get("aliases", [])):
             return idx
 
     # English form names are identities too. Compare normalized word sets so
@@ -1136,6 +1152,15 @@ def resolve_pokemon(name: str) -> tuple[str, Any, int] | None:
     data = _pokemon_data.get(stem)
     if not data:
         return None
+
+    if _regulation_cap is not None:
+        patch_forms = _load_champions_patches()["pokemon"].get(stem, {}).get("forms", [])
+        # An explicitly named later form must not become the default form.
+        # Preserve Gen9 fallback when the input names only the species.
+        if not _is_species_name(name, data):
+            requested = _find_form_index(name, {"forms": [{}, *patch_forms]})
+            if requested and not _visible_form(patch_forms[requested - 1]):
+                return None
 
     data = _apply_champions_pokemon_patch(stem, data)
     form_index = _find_form_index(name, data)
@@ -1344,6 +1369,16 @@ def cmd_item(name: str) -> dict[str, Any]:
     return result
 
 
+def _visible_champions_learnset(stem: str) -> dict[str, list[str]] | list[str] | None:
+    patches = _load_champions_patches()
+    entry = patches.get("learnset", {}).get(stem)
+    if _regulation_cap is None or not isinstance(entry, dict):
+        return entry
+    forms = patches.get("pokemon", {}).get(stem, {}).get("forms", [])
+    hidden = {form["name"] for form in forms if form.get("name") and not _visible_form(form)}
+    return {name: moves for name, moves in entry.items() if name not in hidden}
+
+
 def _get_champions_learnset(stem: str, form_name: str | None = None) -> list[str]:
     """Get the Champions learnset for a stem (optionally for one form).
 
@@ -1354,8 +1389,7 @@ def _get_champions_learnset(stem: str, form_name: str | None = None) -> list[str
     Form-key miss falls back to the species base-form key (the display name,
     e.g. '花叶蒂' under stem '0670-花叶蒂') before giving up.
     """
-    patches = _load_champions_patches()
-    entry = patches.get("learnset", {}).get(stem) if patches else None
+    entry = _visible_champions_learnset(stem)
     if not entry:
         return []
     if isinstance(entry, list):
@@ -1380,8 +1414,7 @@ def _champions_learnset_coverage(stem: str, form_name: str | None) -> dict[str, 
     Returns None when the species has no patch at all (plain Gen9 species);
     otherwise {"form_covered": bool, "available_forms": [...]}.
     """
-    patches = _load_champions_patches()
-    entry = patches.get("learnset", {}).get(stem) if patches else None
+    entry = _visible_champions_learnset(stem)
     if not entry:
         return None
     if isinstance(entry, list):
@@ -1751,8 +1784,7 @@ def _iter_moves(pdata: dict[str, Any], stem: str = ""):
     (schema v2 nested; schema v1 flat yields form_name=None). Otherwise fall
     back to the reference data, whose entries are already form-labelled.
     """
-    patches = _load_champions_patches()
-    entry = patches.get("learnset", {}).get(stem) if patches else None
+    entry = _visible_champions_learnset(stem)
     if entry:
         if isinstance(entry, list):
             for move_name in entry:
@@ -2121,7 +2153,8 @@ def _derive_mega_stone(form_name: str) -> str:
     if form_name.startswith("原始"):
         return "原始回归宝珠"
     if form_name.startswith("超级"):
-        base = form_name[2:]  # Strip "超级" prefix
+        # Poses of Mega Tatsugiri share the same Mega Stone.
+        base = form_name[2:].split("（", 1)[0]
         # Handle X/Y suffixes like 喷火龙Ｘ / 喷火龙Ｙ
         if base.endswith("Ｘ") or base.endswith("Ｙ"):
             return base[:-1] + "进化石" + base[-1]
@@ -2202,9 +2235,10 @@ def _resolve_ability_to_en(ability_name: str) -> str:
             info = _abilities_data.get(locale_hit)
             if info:
                 return info.get("name_en", ability_name)
-    # Preserve unknown English engine names for existing callers.
-    if ability_name.isascii():
-        return ability_name
+        if not ability_name.isascii():
+            resolved = resolve_ability(ability_name)
+            if resolved and resolved[1]:
+                return resolved[1].get("name_en", ability_name)
     return ability_name
 
 
@@ -2222,6 +2256,10 @@ def _resolve_ability_to_zh(ability_name: str) -> str:
         locale_hit = _locale_lookup("abilities", ability_name)
         if isinstance(locale_hit, str):
             return locale_hit
+        if not ability_name.isascii():
+            resolved = resolve_ability(ability_name)
+            if resolved:
+                return resolved[0]
     # Preserve unknown names for existing callers.
     return ability_name
 
@@ -3132,17 +3170,29 @@ def cmd_calc(attacker_name: str, move_name: str, defender_name: str, *extra_args
     except ValueError as exc:
         return {"error": str(exc)}
 
-    # Auto-match preset for partially specified configs (evs/nature/ivs only)
+    def apply_auto_preset(data: dict, form_index: int, override: dict, gender_form: str | None):
+        forms = data.get("forms", [])
+        form = forms[form_index] if 0 <= form_index < len(forms) else {}
+        requested = override.get("form_name")
+        if requested:
+            form = next((entry for entry in forms if entry.get("name") == requested), form)
+        stone = _derive_mega_stone(form.get("name", ""))
+        return _apply_auto_preset_to_override(
+            override, data.get("name_en", ""), gender_form,
+            allow_item=not (stone and resolve_item(stone)),
+        )
+
+    # Auto-match the preset without replacing a resolved required Mega Stone.
     if not att_has_explicit_preset:
-        att_override, att_auto_preset, att_auto_item = _apply_auto_preset_to_override(
-            att_override, att_data.get("name_en", ""), att_gender_form
+        att_override, att_auto_preset, att_auto_item = apply_auto_preset(
+            att_data, att_form_idx, att_override, att_gender_form,
         )
     else:
         att_auto_preset = None
         att_auto_item = None
     if not def_has_explicit_preset:
-        def_override, def_auto_preset, def_auto_item = _apply_auto_preset_to_override(
-            def_override, def_data.get("name_en", ""), def_gender_form
+        def_override, def_auto_preset, def_auto_item = apply_auto_preset(
+            def_data, def_form_idx, def_override, def_gender_form,
         )
     else:
         def_auto_preset = None

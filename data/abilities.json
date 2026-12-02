@@ -41610,5 +41610,69 @@
       "es-419": "Aura Protectora",
       "ko": "파동의방호"
     }
+  },
+  "特级": {
+    "name_zh": "特级",
+    "name_ja": "とくじょう",
+    "name_en": "Special Order",
+    "basic_info": [
+      "可以被交换",
+      "可以被其他特性覆盖",
+      "可以被其他宝可梦复制",
+      "受无特性状态影响",
+      "变身时特性有效",
+      "入场时发动该特性"
+    ],
+    "introduction": "出场时，特攻会提高1级。",
+    "effect": "出场时，特攻提升1级。",
+    "pokemon_list": [
+      {
+        "id": "0978",
+        "name": "米立龙",
+        "form": "超级米立龙（上弓姿势）",
+        "icon": "0 0",
+        "types": [
+          "龙",
+          "水"
+        ],
+        "first_ability": "特级",
+        "second_ability": "",
+        "hidden_ability": ""
+      },
+      {
+        "id": "0978",
+        "name": "米立龙",
+        "form": "超级米立龙（下垂姿势）",
+        "icon": "0 0",
+        "types": [
+          "龙",
+          "水"
+        ],
+        "first_ability": "特级",
+        "second_ability": "",
+        "hidden_ability": ""
+      },
+      {
+        "id": "0978",
+        "name": "米立龙",
+        "form": "超级米立龙（平挺姿势）",
+        "icon": "0 0",
+        "types": [
+          "龙",
+          "水"
+        ],
+        "first_ability": "特级",
+        "second_ability": "",
+        "hidden_ability": ""
+      }
+    ],
+    "localized_names": {
+      "fr": "Saveur Spéciale",
+      "de": "Spezialqualität",
+      "it": "Primascelta",
+      "es-ES": "Comanda Especial",
+      "es-419": "Menú Especial",
+      "ko": "특상"
+    }
   }
 }

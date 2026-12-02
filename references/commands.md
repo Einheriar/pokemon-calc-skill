@@ -28,11 +28,15 @@ python scripts/query.py calc 烈焰猴 火焰拳 巨钳螳螂 --patch 2026-12-02
 python scripts/query.py find-move 嬉闹 --patch 2026-12-02
 ```
 
-`--patch` 可放在命令前或后。省略时，默认选择随 Skill 发布的最高日期补丁 ID，按打包版本决定，不读取当前日期或联网检查。`baseline` 表示补丁前的 Champions 基线，`2026-12-02` 固定使用「2026-12-2宝可梦冠军平衡性补丁」。补丁只用于 Champions 数据，Gen9 正作记录不套用。
+`--patch` 可放在命令前或后。省略时，使用随 Skill 打包的最新补丁，本版为「M-D 新规则补丁」。`2026-12-02` 固定使用此补丁，`baseline` 回查这批平衡调整前的 Champions 数据。补丁适用于 Champions 各套规则。
+
+默认配套使用 M-D 规则视图和 M-D 新规则补丁。`--regulation` 选择 Champions 形态和学招的规则范围，`--patch` 选择平衡调整版本。随包赛事、官方实机天梯、Showdown 月报和 574 条速度参照以各自标注的 M-C 快照为准。
 
 被补丁实际影响的查询或计算结果会在对应实体信息上带 `balance_patch`，其中包含最近贡献补丁的 ID、名称、生效日和官方来源；`balance_changes` 逐项列出修改字段和值，并标明来源补丁。计算时，招式改动位于 `move_info`，显式启用的火力提升位于对应一方的 `attacker_info` / `defender_info`。新增学招在 `learnset` 中通过 `added_moves` 标明，在 `find-move` 命中项通过 `added_to_forms` 标明。没有受补丁影响的实体不显示补丁标记。查询使用的补丁版本应与计算使用的版本一致，回答时引用脚本返回的补丁来源。
 
 本补丁把招式命中率作为更新后的字段返回，但 `calc` 不把命中概率折进伤害范围或 KO 概率。畏缩概率不参与伤害模拟。引火的 Mega 继承效果通过计算态 `fire_boost` 表达，应由用户输入是否已触发；仅指定特性名不会推断触发状态。`calc-raw` 接收用户提供的招式参数，不读取补丁招式数值；其 `fire_boost` 状态仍会校验是否有支持的补丁。坚毅的查询结果会说明替身穿透，但伤害引擎不模拟替身承伤。
+
+M-D 中使用「特级」（Special Order）特性时，需通过 `ability:"Special Order"` 与 `ability_on:true` 明确表示其入场效果已触发；计算引擎据此把特攻提升一级。仅指定特性名称不代表已触发。
 
 ## speed 速度计算器
 

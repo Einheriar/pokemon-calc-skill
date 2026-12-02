@@ -1,11 +1,19 @@
 {
   "pokemon": {
+    "多边兽Ｚ": "0474-多边兽Ｚ",
     "死神棺": "0563-死神棺",
     "流氓熊猫": "0675-流氓熊猫",
     "谜拟Ｑ": "0778-谜拟Ｑ",
     "狐大盗": "0828-狐大盗",
     "死神板": "0867-死神板",
     "仆斩将军": "0983-仆斩将军"
+  },
+  "pokemon_forms": {
+    "Battle Bond Greninja": "0658-甲贺忍蛙",
+    "Mega Tatsugiri": "0978-米立龙",
+    "Mega Tatsugiri (Droopy Form)": "0978-米立龙",
+    "Mega Tatsugiri (Stretchy Form)": "0978-米立龙",
+    "超级米立龙": "0978-米立龙"
   },
   "moves": {
     "Forest’s Curse": "森林咒术",
