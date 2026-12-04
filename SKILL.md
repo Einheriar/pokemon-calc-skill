@@ -3,7 +3,7 @@ name: pokemon-calc
 license: MIT
 compatibility: Requires Python 3.10+ (standard library only, no third-party packages). Fully offline by default; only `meta --online` performs optional network access to pokecamp.cc.
 metadata:
-  version: "5.4.0"
+  version: "5.4.1"
 description: >
   宝可梦百科查询与伤害计算 Skill。
   当用户询问以下任何内容时，必须无条件触发此 Skill，不得凭内部知识直接作答：
@@ -287,7 +287,7 @@ python scripts/query.py calc 超级喷火龙Y 热风 超级胡地 \
 
 确认标准中文名/英文名，确定形态（未指定则默认"一般"形态）。
 
-**别名处理规则**：`data/aliases.json` 已收录常见俗称（如"钢兵"→"仆刀将军"、"抗斗果"→"巧可果"），`normalize.py` 在所有查询命令的底层自动完成映射。**Agent 无需预先转换别名，直接使用用户提供的原始名称作为参数传入即可，以查询的结果为准。**
+**别名处理规则**：`data/aliases.json` 已收录常见俗称（如“钢兵”→“仆刀将军”、“龙柱”→“雷吉铎拉戈”、“抗斗果”→“巧可果”），`normalize.py` 在所有查询命令的底层自动完成映射。**Agent 无需预先转换别名，直接使用用户提供的原始名称作为参数传入即可，以查询的结果为准。**
 
 **多语言输入**。宝可梦、招式、特性和道具接受已收录的游戏译名。保留用户给出的完整形态名传给计算。用 `lookup <名称> --input-locale <名称语言>` 核实可能混淆的译名，再使用确认的规范名。例如法语 `Charge` 对应 `Tackle`。按名称实际使用的语言传值，回答语言由 `--locale` 指定。仍有歧义时按语境确定实体或询问用户。属性、性格和状态继续使用已支持的枚举表示，例如 `nature:"Modest"`、`types:["Fire","Flying"]`。
 
@@ -393,6 +393,7 @@ python scripts/query.py calc 超级喷火龙Y 热风 超级胡地 \
 - 查宝可梦速度能力值用 `speed <宝可梦>`，已有实战速度用 `speed --value <数值>`。配置和顺风等参数见[命令参考](references/commands.md#speed-速度计算器)。
 - 计算时先给面板速度，有修正时同时给实战速度及条件。回答默认附上实战速度 **±5** 内的参照，并注明范围。用 `--range N` 调整范围，`0` 仅查同速。
 - 从 `references.matches` 按速度分组，简列窗口内有命中的更快、同速和更慢配置，标明差值。配置和状态用半角方括号，如“大嘴鸥 [极速] [围巾]”。形态与性别分组用圆括号。
+- 内置参照包含 M-C 原有配置和用户精选的 M-D 新配置。`[无努力]` 为 0 速度 SP、31 速度 IV、中性速度性格。`[极限零速]` 为 0 速度 SP、0 速度 IV、减速性格。`[顺风]` 与 `[速度+2]` 表示已应用的实战修正。
 
 速度线按种族值命名。135 及以上是超高速线，120 是高速线，另有 100／80／50 线。下表为 31 速度 IV、32 速度 SP 的面板基准，可直接引用。
 

@@ -39,7 +39,7 @@ pokemon-calc/
 │   ├── name_index.json   # 中英文名称索引
 │   ├── setdex.json       # VGC 预设配置（208 个物种键，314 个预设：264 个旧套 + 50 个双打 Top50 推导套）
 │   ├── aliases.json      # 玩家俗称 → 标准名称映射
-│   ├── speed_tiers.json  # 574条精选速度参照，脚本按可变能力值窗口检索
+│   ├── speed_tiers.json  # 618 条精选速度参照，脚本按可变能力值窗口检索
 │   ├── usage_stats.json  # 环境使用率快照（pokecamp.cc / Limitless 赛事数据）
 │   ├── meta_teams.json   # 近期赛事队伍快照（前 12 支，pokecamp.cc / Limitless 赛事数据）
 │   └── teams_full.json.gz # 全量赛事队伍内置包（当前窗口全部队伍 + 完整明细，gzip 压缩）
@@ -71,7 +71,7 @@ pokemon-calc/
 
 顺风使用速度命令专用 `field_ov.is_tailwind` 布尔值。入口单独验证并取出该字段，其余参数仍走共享 Field 校验；没有给共享 Field 或伤害计算增加无法区分双方的全局顺风。`get_effective_speed(..., tailwind=False)` 的关键字参数只作用于本次目标，默认调用行为不变；为 true 时将 2 倍纳入原有固定点倍率链，之后统一取整、处理麻痹与上限。查询参照使用顺风后的最终速度，默认 ±5 或指定 `--range N`；现有参考索引不改写。
 
-`data/speed_tiers.json` 是自包含运行时数据：schema v1、level 50、regulation M-C、count 574、source SHA-256、profile 短码与 150 个速度分组，每个配置保存 `[显示名称, profile短码, 状态]`。`speed_tiers.find_speed_references(data_dir, value, radius=5)` 只用标准库读取并二分截取闭区间，数据目录遵循 `POKEMON_CALC_DATA_DIR`，不依赖维护仓库的 plans/cache。按需加载数据发生在 Python 中，不进入 LLM 上下文。
+`data/speed_tiers.json` 使用 schema v1，收录 50 级 M-D 视图下的 618 条精选参照和 155 个速度分组。每个配置保存 `[显示名称, profile短码, 状态]`。`source_sha256` 按收录日期顺序拼接 M-C 和 M-D 审核 JSON 的原始字节后计算。`speed_tiers.find_speed_references(data_dir, value, radius=5)` 按 `POKEMON_CALC_DATA_DIR` 读取内置索引并二分截取闭区间。只有命中条目进入 LLM 上下文。
 
 维护名单或基础数据时，先用 `cache/build_speed_tiers_review.py` 重建审核 JSON，再运行独立数值／范围校验；通过后运行 `python cache/build_speed_tiers_data.py` 编译运行时文件，并跑 `python cache/test_speed_command.py`。完整数值、人工收集源表及 token 报告继续保留在维护仓库 `plans/`。新运行时只增加小型精选索引，不携带完整审核 JSON。
 
@@ -79,7 +79,7 @@ pokemon-calc/
 
 当前累积 Champions 规则为 M-A 至 M-D，规则身份、顺序和当前视图由 `data/regulation_manifest.json` 声明。M-D 源数据来自 champout v1.3.0（上游 commit `55b49cd`，2026-12-02）。该版本新增的上游原始数据为 32 条 M-D 记录，涉及 24 个全国图鉴编号。构建后为 254 个物种键（含 6 个外观-only 空条目）、379 种形态（M-A 275 / M-B 38 / M-C 34 / M-D 32）；学习面覆盖 248 个物种键及 379 种形态，招式补丁 778 条。
 
-`--regulation` 选择形态与学招的累积规则上限；`--patch` 选择独立的 Champions 平衡调整版本。二者互不替代。默认规则视图为 M-D，默认平衡补丁取随 Skill 打包的最新版本。M-D 规则数据不自动升级环境统计快照：赛事、官方实机天梯、Showdown 与速度参照仍须按各自文件标记 M-C，直至对应快照单独刷新。
+`--regulation` 选择形态与学招的累积规则上限；`--patch` 选择独立的 Champions 平衡调整版本。二者互不替代。默认规则视图为 M-D，默认平衡补丁取随 Skill 打包的最新版本。精选速度参照覆盖至 M-D，赛事、官方实机天梯和 Showdown 仍沿用各自的 M-C 快照。
 
 「M-D 新规则补丁」以生效日 `2026-12-02` 存为稳定 ID。查询和计算默认在 M-D 规则数据上叠加该补丁。`--patch baseline` 读取这批调整前的 Champions 数值，`--patch 2026-12-02` 固定选取该补丁。结果中的 `balance_patch` 与 `balance_changes` 标明实际修改字段和来源。
 
@@ -616,6 +616,11 @@ git push pokemon-calc pokemon-calc-branch:main
 ## 版本历史
 
 版本号与 git commit 历史一致。仅记录有真实意义的功能/修复变动，跳过纯临时存档与琐碎备份。
+
+### 5.4.1（2026-12-04）
+
+- 增补 44 条 M-D 速度参照，合计 618 条、155 个速度档位。吃吼霸的极限零速为 36，雷吉铎拉戈收录围巾极速和三档顺风速度。
+- 新增岩柱、龙柱、电柱、冰柱、钢柱、钢羊、岩牛和草鹿八个宝可梦俗称。
 
 ### 5.4.0（2026-12-02）
 

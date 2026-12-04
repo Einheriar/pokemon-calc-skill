@@ -5,7 +5,7 @@
 
 # pokemon-calc: Pokédex & Damage Calculator for AI Agents
 
-**v5.2.1** simplifies the Skill's Speed instructions. Answers include nearby Speed benchmarks within ±5 by default, with an adjustable range and Tailwind support. See the [Speed command](references/commands.md#speed-速度计算器).
+**v5.4.1** adds 44 Regulation M-D Speed benchmarks and eight Chinese Pokémon nicknames. The [Speed command](references/commands.md#speed-速度计算器) now has 618 benchmarks and returns matches within ±5 by default.
 
 Traditional Pokémon damage calculators are web apps or tools built for humans. `pokemon-calc` is a purpose-built computation engine designed for **AI Agents (Large Language Models)**.
 
