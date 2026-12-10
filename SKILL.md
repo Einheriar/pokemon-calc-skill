@@ -93,9 +93,9 @@ meta --source showdown [--format ...]        # Showdown 天梯月报（含使用
 meta --source <tournament|ladder|ingame|showdown>  # 数据源：tournament=赛事（默认），ladder/ingame=官方排位，showdown=Showdown 天梯
 ```
 
-> **数据性质说明**：`meta` 默认源（tournament）来自 pokecamp.cc 聚合的 Limitless 公开赛事统计，属于**赛事数据**，统计窗口以 `meta.date_range` 为准。内置 M-C 快照包含 312 个使用率条目、6,469 支队伍，上游统计 135 场赛事，其中 134 场有队伍详情；需要最新窗口时加 `--online`。`--source ladder`（等价 `ingame`）为 Pokémon Champions **官方实机排位**数据：总榜**只有名次**（`rank_only: true`，官方不公布使用率/胜率），单只详情的配招/道具/特性/性格/努力分配为真实百分比（需 `--online`）；`--source showdown` 为 Showdown 天梯月报（含使用率，`meta.month` 注明实际月份）。天梯源用 `--format singles|doubles` 切换单/双打（默认双打，输出 `meta.format_note` 会注明），不支持 `--teams` 等队伍查询。全量队伍及其道具/特性/招式/性格明细作为压缩包**内置发布**（`data/teams_full.json.gz`），首次执行全量查询时自动派生本地 SQLite 索引（一次性，数秒，之后离线可用）；所有查询输出硬上限 50 条，原始数据与索引永不进入上下文。回答中注明数据窗口（`meta.date_range`）与来源（`meta.origin`：snapshot=内置数据，cache=此前在线拉取的缓存，online=本次实时拉取）。
+> **数据性质说明**：`meta` 默认源（tournament）来自 pokecamp.cc 聚合的 Limitless 公开赛事统计，属于**赛事数据**，统计窗口以 `meta.date_range` 为准。内置 M-D 快照包含 195 个使用率条目、15 场赛事和 820 支完整队伍；需要最新窗口时加 `--online`。`--source ladder`（等价 `ingame`）为 Pokémon Champions **官方实机排位**数据：总榜**只有名次**（`rank_only: true`，官方不公布使用率/胜率），单只详情的配招/道具/特性/性格/努力分配为真实百分比（需 `--online`）；`--source showdown` 为 Showdown 天梯月报（含使用率，`meta.month` 注明实际月份）。天梯源用 `--format singles|doubles` 切换单/双打（默认双打，输出 `meta.format_note` 会注明），不支持 `--teams` 等队伍查询。全量队伍及其道具/特性/招式/性格明细作为压缩包**内置发布**（`data/teams_full.json.gz`），首次执行全量查询时自动派生本地 SQLite 索引（一次性，数秒，之后离线可用）；所有查询输出硬上限 50 条，原始数据与索引永不进入上下文。回答中注明数据窗口（`meta.date_range`）与来源（`meta.origin`：snapshot=内置数据，cache=此前在线拉取的缓存，online=本次实时拉取）。
 >
-> **内置快照时效**：赛事使用率与队伍窗口为 2026-10-16 至 2026-11-16（M-C）；官方实机天梯为 2026-11-16 的 M-C 名次快照（262 条记录，明确关联的 Mega 合并，不同性别等独立战斗形态分别保留）；Showdown 为 2026-10 月报（M-C）。天梯热门预设取自同批 2026-11-16 双打 Top50，按 50 个战斗形态保留 50 套，其中爱管侍、幽尾玄鱼的雌雄配置各自独立。来源网站的更新节奏不代表内置文件自动更新，抓取/构建日期不等于统计日期；回答以返回的日期与规则为准。
+> **内置快照时效**　赛事使用率与队伍窗口为 2026-11-10 至 2026-12-10（M-D）。官方实机天梯为 2026-12-10 的 M-D 名次快照（288 条记录），双打 Top50 同批生成 50 套热门预设。Showdown 为 2026-11 的 M-C 月报。回答时使用各来源响应中的赛制与统计日期。
 >
 > **智能推断规则**：`meta` 不带任何标志时，按位置参数自动推断——纯数字 → 队伍详情（天梯源下为"第 N 名是谁"的名次反查）；宝可梦名 → 单只使用率详情；空 → 使用率排行。带 `--teams` 强制走队伍查询，带 `--usage` 强制走使用率查询。旧命令 `usage` / `teams` 仍可用（自动转发到 `meta`，输出 deprecation 警告）。
 >

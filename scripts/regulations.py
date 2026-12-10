@@ -31,7 +31,7 @@ _FALLBACK = {
         {"id": "M-C", "order": 30},
         {"id": "M-D", "order": 40},
     ],
-    "sources": {"tournament": "M-C", "ingame": "M-C", "showdown": "M-C"},
+    "sources": {"tournament": "M-D", "ingame": "M-D", "showdown": "M-C"},
 }
 
 

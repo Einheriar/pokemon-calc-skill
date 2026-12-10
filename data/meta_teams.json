@@ -2,226 +2,119 @@
  "meta": {
   "source": "pokecamp.cc（基于 Limitless 公开赛事统计）",
   "source_url": "https://pokecamp.cc/zh/champions/teams",
-  "format": "M-C",
+  "format": "M-D",
   "date_range": {
-   "from": "2026-10-16",
-   "to": "2026-11-16"
+   "from": "2026-11-10",
+   "to": "2026-12-10"
   },
-  "tournament_count": 135,
-  "team_count": 6469,
-  "fetched_at": "2026-11-17T01:18:22Z",
+  "tournament_count": 15,
+  "team_count": 820,
+  "fetched_at": "2026-12-10T13:53:45Z",
   "top": 12
  },
  "teams": [
   {
-   "id": "6af176bdc931f53978d9707a:28",
+   "id": "6afff366ada8eea1c94ce8ca:0",
    "tournament": {
-    "name": "Sketch Academy Sunday Regulation M-C Tournament",
-    "date": "2026-11-16"
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
    },
-   "player": "Papucaru",
-   "country": "AR",
+   "player": "ZerkomVGC",
+   "country": "IT",
    "placing": 1,
    "record": {
-    "wins": 7,
+    "wins": 10,
     "losses": 2,
     "ties": 0
    },
    "pokemon": [
     {
-     "identifier": "kangaskhan",
-     "name_zh": "袋兽",
-     "item_en": "Life Orb",
-     "item_zh": "生命宝珠",
-     "ability_en": "Scrappy",
-     "ability_zh": "胆量",
-     "moves_en": [
-      "Fake Out",
-      "Hammer Arm",
-      "Double-Edge",
-      "Brick Break"
-     ],
-     "moves_zh": [
-      "击掌奇袭",
-      "臂锤",
-      "舍身冲撞",
-      "劈瓦"
-     ],
-     "nature_en": "Brave",
-     "nature_zh": "勇敢"
-    },
-    {
-     "identifier": "farigiraf",
-     "name_zh": "奇麒麟",
-     "item_en": "Colbur Berry",
-     "item_zh": "刺耳果",
-     "ability_en": "Armor Tail",
-     "ability_zh": "尾甲",
-     "moves_en": [
-      "Expanding Force",
-      "Trick Room",
-      "Imprison",
-      "Protect"
-     ],
-     "moves_zh": [
-      "广域战力",
-      "戏法空间",
-      "封印",
-      "守住"
-     ],
-     "nature_en": "Relaxed",
-     "nature_zh": "悠闲"
-    },
-    {
-     "identifier": "camerupt-mega",
-     "name_zh": "超级喷火驼",
-     "item_en": "Cameruptite",
-     "item_zh": "喷火驼进化石",
-     "ability_en": "Sheer Force",
-     "ability_zh": "强行",
-     "moves_en": [
-      "Heat Wave",
-      "Earth Power",
-      "Ancient Power",
-      "Protect"
-     ],
-     "moves_zh": [
-      "热风",
-      "大地之力",
-      "原始之力",
-      "守住"
-     ],
-     "nature_en": "Quiet",
-     "nature_zh": "冷静",
-     "pre_mega_ability_en": "Solid Rock",
-     "pre_mega_ability_zh": "坚硬岩石"
-    },
-    {
-     "identifier": "drampa",
-     "name_zh": "老翁龙",
-     "item_en": "Expert Belt",
-     "item_zh": "达人带",
-     "ability_en": "Cloud Nine",
-     "ability_zh": "无关天气",
-     "moves_en": [
-      "Dragon Pulse",
-      "Flamethrower",
-      "Thunderbolt",
-      "Protect"
-     ],
-     "moves_zh": [
-      "龙之波动",
-      "喷射火焰",
-      "十万伏特",
-      "守住"
-     ],
-     "nature_en": "Quiet",
-     "nature_zh": "冷静"
-    },
-    {
-     "identifier": "rillaboom",
-     "name_zh": "轰擂金刚猩",
-     "item_en": "Iron Ball",
-     "item_zh": "黑色铁球",
-     "ability_en": "Grassy Surge",
-     "ability_zh": "青草制造者",
-     "moves_en": [
-      "Wood Hammer",
-      "Grassy Glide",
-      "High Horsepower",
-      "Fake Out"
-     ],
-     "moves_zh": [
-      "木槌",
-      "青草滑梯",
-      "十万马力",
-      "击掌奇袭"
-     ],
-     "nature_en": "Brave",
-     "nature_zh": "勇敢"
-    },
-    {
-     "identifier": "vivillon",
-     "name_zh": "彩粉蝶",
+     "identifier": "whimsicott",
+     "name_zh": "风妖精",
      "item_en": "Focus Sash",
      "item_zh": "气势披带",
-     "ability_en": "Compound Eyes",
-     "ability_zh": "复眼",
+     "ability_en": "Prankster",
+     "ability_zh": "恶作剧之心",
      "moves_en": [
-      "Hurricane",
-      "Sleep Powder",
-      "Rage Powder",
+      "Moonblast",
+      "Tailwind",
+      "Encore",
       "Protect"
      ],
      "moves_zh": [
-      "暴风",
-      "催眠粉",
-      "愤怒粉",
+      "月亮之力",
+      "顺风",
+      "再来一次",
       "守住"
      ],
      "nature_en": "Timid",
      "nature_zh": "胆小"
-    }
-   ]
-  },
-  {
-   "id": "6afa543ab2fccaf0272d39cd:0",
-   "tournament": {
-    "name": "Warm-up for LAIC! 🔥🔥🔥🔥Decode Store",
-    "date": "2026-11-16"
-   },
-   "player": "Zytar",
-   "country": "BR",
-   "placing": 1,
-   "record": {
-    "wins": 6,
-    "losses": 2,
-    "ties": 0
-   },
-   "pokemon": [
+    },
     {
-     "identifier": "basculegion-male",
-     "name_zh": "幽尾玄鱼",
-     "item_en": "Mystic Water",
-     "item_zh": "神秘水滴",
-     "ability_en": "Adaptability",
-     "ability_zh": "适应力",
+     "identifier": "regidrago",
+     "name_zh": "雷吉铎拉戈",
+     "item_en": "Life Orb",
+     "item_zh": "生命宝珠",
+     "ability_en": "Dragon's Maw",
+     "ability_zh": "龙颚",
      "moves_en": [
-      "Wave Crash",
-      "Last Respects",
-      "Aqua Jet",
+      "Dragon Energy",
+      "Earth Power",
+      "Draco Meteor",
       "Protect"
      ],
      "moves_zh": [
-      "波动冲",
-      "扫墓",
-      "水流喷射",
+      "巨龙威能",
+      "大地之力",
+      "流星群",
       "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小"
+    },
+    {
+     "identifier": "gholdengo",
+     "name_zh": "赛富豪",
+     "item_en": "Choice Specs",
+     "item_zh": "讲究眼镜",
+     "ability_en": "Good as Gold",
+     "ability_zh": "黄金之躯",
+     "moves_en": [
+      "Make It Rain",
+      "Shadow Ball",
+      "Power Gem",
+      "Trick"
+     ],
+     "moves_zh": [
+      "淘金潮",
+      "暗影球",
+      "力量宝石",
+      "戏法"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛"
+    },
+    {
+     "identifier": "rillaboom",
+     "name_zh": "轰擂金刚猩",
+     "item_en": "Assault Vest",
+     "item_zh": "突击背心",
+     "ability_en": "Grassy Surge",
+     "ability_zh": "青草制造者",
+     "moves_en": [
+      "Wood Hammer",
+      "High Horsepower",
+      "Grassy Glide",
+      "Fake Out"
+     ],
+     "moves_zh": [
+      "木槌",
+      "十万马力",
+      "青草滑梯",
+      "击掌奇袭"
      ],
      "nature_en": "Adamant",
      "nature_zh": "固执"
-    },
-    {
-     "identifier": "garchomp",
-     "name_zh": "烈咬陆鲨",
-     "item_en": "Life Orb",
-     "item_zh": "生命宝珠",
-     "ability_en": "Rough Skin",
-     "ability_zh": "粗糙皮肤",
-     "moves_en": [
-      "Rock Slide",
-      "Earthquake",
-      "Dragon Claw",
-      "Protect"
-     ],
-     "moves_zh": [
-      "岩崩",
-      "地震",
-      "龙爪",
-      "守住"
-     ],
-     "nature_en": "Jolly",
-     "nature_zh": "爽朗"
     },
     {
      "identifier": "charizard-mega-y",
@@ -231,15 +124,15 @@
      "ability_en": "Drought",
      "ability_zh": "日照",
      "moves_en": [
-      "Weather Ball",
       "Heat Wave",
-      "Solar Beam",
+      "Scorching Sands",
+      "Weather Ball",
       "Protect"
      ],
      "moves_zh": [
-      "气象球",
       "热风",
-      "日光束",
+      "热沙大地",
+      "气象球",
       "守住"
      ],
      "nature_en": "Modest",
@@ -256,300 +149,79 @@
      "ability_zh": "轻装",
      "moves_en": [
       "Close Combat",
-      "Dire Claw",
+      "Gunk Shot",
       "Rock Tomb",
       "Protect"
      ],
      "moves_zh": [
       "近身战",
-      "克命爪",
+      "垃圾射击",
       "岩石封锁",
       "守住"
      ],
      "nature_en": "Adamant",
      "nature_zh": "固执"
-    },
-    {
-     "identifier": "kingambit",
-     "name_zh": "仆刀将军",
-     "item_en": "Chople Berry",
-     "item_zh": "莲蒲果",
-     "ability_en": "Defiant",
-     "ability_zh": "不服输",
-     "moves_en": [
-      "Sucker Punch",
-      "Iron Head",
-      "Kowtow Cleave",
-      "Low Kick"
-     ],
-     "moves_zh": [
-      "突袭",
-      "铁头",
-      "仆刀",
-      "踢倒"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    },
-    {
-     "identifier": "whimsicott",
-     "name_zh": "风妖精",
-     "item_en": "Focus Sash",
-     "item_zh": "气势披带",
-     "ability_en": "Prankster",
-     "ability_zh": "恶作剧之心",
-     "moves_en": [
-      "Protect",
-      "Encore",
-      "Moonblast",
-      "Tailwind"
-     ],
-     "moves_zh": [
-      "守住",
-      "再来一次",
-      "月亮之力",
-      "顺风"
-     ],
-     "nature_en": "Timid",
-     "nature_zh": "胆小"
     }
    ]
   },
   {
-   "id": "6af176bdc931f53978d9707a:29",
+   "id": "6afff366ada8eea1c94ce8ca:1",
    "tournament": {
-    "name": "Sketch Academy Sunday Regulation M-C Tournament",
-    "date": "2026-11-16"
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
    },
-   "player": "systemsolo",
-   "country": "US",
+   "player": "tenki",
+   "country": "MY",
    "placing": 2,
    "record": {
-    "wins": 7,
-    "losses": 2,
+    "wins": 11,
+    "losses": 1,
     "ties": 0
    },
    "pokemon": [
     {
-     "identifier": "metagross-mega",
-     "name_zh": "超级巨金怪",
-     "item_en": "Metagrossite",
-     "item_zh": "巨金怪进化石",
-     "ability_en": "Tough Claws",
-     "ability_zh": "硬爪",
+     "identifier": "armarouge",
+     "name_zh": "红莲铠骑",
+     "item_en": "Weakness Policy",
+     "item_zh": "弱点保险",
+     "ability_en": "Weak Armor",
+     "ability_zh": "碎裂铠甲",
      "moves_en": [
-      "Protect",
-      "Steel Roller",
-      "Psychic Fangs",
-      "Stomping Tantrum"
-     ],
-     "moves_zh": [
-      "守住",
-      "铁滚轮",
-      "精神之牙",
-      "跺脚"
-     ],
-     "nature_en": "Jolly",
-     "nature_zh": "爽朗",
-     "pre_mega_ability_en": "Clear Body",
-     "pre_mega_ability_zh": "恒净之躯"
-    },
-    {
-     "identifier": "delphox",
-     "name_zh": "妖火红狐",
-     "item_en": "Life Orb",
-     "item_zh": "生命宝珠",
-     "ability_en": "Magician",
-     "ability_zh": "魔术师",
-     "moves_en": [
-      "Protect",
-      "Flamethrower",
+      "Heat Wave",
       "Expanding Force",
-      "Nasty Plot"
+      "Stored Power",
+      "Protect"
      ],
      "moves_zh": [
-      "守住",
-      "喷射火焰",
+      "热风",
       "广域战力",
-      "诡计"
+      "辅助力量",
+      "守住"
      ],
-     "nature_en": "Modest",
-     "nature_zh": "内敛"
-    },
-    {
-     "identifier": "indeedee-female",
-     "name_zh": "爱管侍（雌性的样子）",
-     "item_en": "Rocky Helmet",
-     "item_zh": "凸凸头盔",
-     "ability_en": "Psychic Surge",
-     "ability_zh": "精神制造者",
-     "moves_en": [
-      "Protect",
-      "Psychic",
-      "Trick Room",
-      "Follow Me"
-     ],
-     "moves_zh": [
-      "守住",
-      "精神强念",
-      "戏法空间",
-      "看我嘛"
-     ],
-     "nature_en": "Relaxed",
-     "nature_zh": "悠闲"
-    },
-    {
-     "identifier": "sneasler",
-     "name_zh": "大狃拉",
-     "item_en": "Psychic Seed",
-     "item_zh": "精神种子",
-     "ability_en": "Unburden",
-     "ability_zh": "轻装",
-     "moves_en": [
-      "Protect",
-      "Close Combat",
-      "Dire Claw",
-      "Throat Chop"
-     ],
-     "moves_zh": [
-      "守住",
-      "近身战",
-      "克命爪",
-      "深渊突刺"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
+     "nature_en": "Timid",
+     "nature_zh": "胆小"
     },
     {
      "identifier": "primarina",
      "name_zh": "西狮海壬",
-     "item_en": "Leftovers",
-     "item_zh": "吃剩的东西",
+     "item_en": "Assault Vest",
+     "item_zh": "突击背心",
      "ability_en": "Liquid Voice",
      "ability_zh": "湿润之声",
      "moves_en": [
-      "Protect",
       "Hyper Voice",
-      "Moonblast",
-      "Calm Mind"
-     ],
-     "moves_zh": [
-      "守住",
-      "巨声",
-      "月亮之力",
-      "冥想"
-     ],
-     "nature_en": "Modest",
-     "nature_zh": "内敛"
-    },
-    {
-     "identifier": "raichu-mega-y",
-     "name_zh": "超级雷丘 Y",
-     "item_en": "Raichunite Y",
-     "item_zh": "雷丘进化石Ｙ",
-     "ability_en": "No Guard",
-     "ability_zh": "无防守",
-     "moves_en": [
-      "Protect",
-      "Zap Cannon",
-      "Focus Blast",
-      "Fake Out"
-     ],
-     "moves_zh": [
-      "守住",
-      "电磁炮",
-      "真气弹",
-      "击掌奇袭"
-     ],
-     "nature_en": "Timid",
-     "nature_zh": "胆小",
-     "pre_mega_ability_en": "Lightning Rod",
-     "pre_mega_ability_zh": "避雷针"
-    }
-   ]
-  },
-  {
-   "id": "6afa543ab2fccaf0272d39cd:1",
-   "tournament": {
-    "name": "Warm-up for LAIC! 🔥🔥🔥🔥Decode Store",
-    "date": "2026-11-16"
-   },
-   "player": "BeeSilvaa",
-   "country": "BR",
-   "placing": 2,
-   "record": {
-    "wins": 6,
-    "losses": 2,
-    "ties": 0
-   },
-   "pokemon": [
-    {
-     "identifier": "annihilape",
-     "name_zh": "弃世猴",
-     "item_en": "Choice Scarf",
-     "item_zh": "讲究围巾",
-     "ability_en": "Defiant",
-     "ability_zh": "不服输",
-     "moves_en": [
-      "Close Combat",
-      "Phantom Force",
-      "Rock Tomb",
-      "U-turn"
-     ],
-     "moves_zh": [
-      "近身战",
-      "潜灵奇袭",
-      "岩石封锁",
-      "急速折返"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    },
-    {
-     "identifier": "venusaur",
-     "name_zh": "妙蛙花",
-     "item_en": "Focus Sash",
-     "item_zh": "气势披带",
-     "ability_en": "Chlorophyll",
-     "ability_zh": "叶绿素",
-     "moves_en": [
-      "Leaf Storm",
-      "Sludge Bomb",
-      "Sleep Powder",
-      "Protect"
-     ],
-     "moves_zh": [
-      "飞叶风暴",
-      "污泥炸弹",
-      "催眠粉",
-      "守住"
-     ],
-     "nature_en": "Modest",
-     "nature_zh": "内敛"
-    },
-    {
-     "identifier": "gardevoir-mega",
-     "name_zh": "超级沙奈朵",
-     "item_en": "Gardevoirite",
-     "item_zh": "沙奈朵进化石",
-     "ability_en": "Pixilate",
-     "ability_zh": "妖精皮肤",
-     "moves_en": [
-      "Hyper Voice",
-      "Expanding Force",
-      "Moonblast",
-      "Protect"
+      "Dazzling Gleam",
+      "Energy Ball",
+      "Aqua Jet"
      ],
      "moves_zh": [
       "巨声",
-      "广域战力",
-      "月亮之力",
-      "守住"
+      "魔法闪耀",
+      "能量球",
+      "水流喷射"
      ],
      "nature_en": "Modest",
-     "nature_zh": "内敛",
-     "pre_mega_ability_en": "Trace",
-     "pre_mega_ability_zh": "复制"
+     "nature_zh": "内敛"
     },
     {
      "identifier": "indeedee-female",
@@ -562,38 +234,1240 @@
       "Psychic",
       "Follow Me",
       "Helping Hand",
-      "Protect"
+      "Trick Room"
      ],
      "moves_zh": [
       "精神强念",
       "看我嘛",
       "帮助",
+      "戏法空间"
+     ],
+     "nature_en": "Bold",
+     "nature_zh": "大胆"
+    },
+    {
+     "identifier": "dondozo",
+     "name_zh": "吃吼霸",
+     "item_en": "Leftovers",
+     "item_zh": "吃剩的东西",
+     "ability_en": "Unaware",
+     "ability_zh": "纯朴",
+     "moves_en": [
+      "Wave Crash",
+      "Order Up",
+      "Earthquake",
+      "Protect"
+     ],
+     "moves_zh": [
+      "波动冲",
+      "上菜",
+      "地震",
+      "守住"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    },
+    {
+     "identifier": "tatsugiri-curly-mega",
+     "name_zh": "超级米立龙(上弓姿势)",
+     "item_en": "Tatsugirinite",
+     "item_zh": "米立龙进化石",
+     "ability_en": "Premium Grade",
+     "ability_zh": "特上",
+     "moves_en": [
+      "Muddy Water",
+      "Dragon Pulse",
+      "Draco Meteor",
+      "Protect"
+     ],
+     "moves_zh": [
+      "浊流",
+      "龙之波动",
+      "流星群",
+      "守住"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛",
+     "pre_mega_ability_en": "Commander",
+     "pre_mega_ability_zh": "发号施令"
+    },
+    {
+     "identifier": "beedrill-mega",
+     "name_zh": "超级大针蜂",
+     "item_en": "Beedrillite",
+     "item_zh": "大针蜂进化石",
+     "ability_en": "Adaptability",
+     "ability_zh": "适应力",
+     "moves_en": [
+      "Poison Jab",
+      "U-turn",
+      "Drill Run",
+      "Protect"
+     ],
+     "moves_zh": [
+      "毒击",
+      "急速折返",
+      "直冲钻",
+      "守住"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执",
+     "pre_mega_ability_en": "Sniper",
+     "pre_mega_ability_zh": "狙击手"
+    }
+   ]
+  },
+  {
+   "id": "6afff366ada8eea1c94ce8ca:2",
+   "tournament": {
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
+   },
+   "player": "LelloCartello",
+   "country": "IT",
+   "placing": 3,
+   "record": {
+    "wins": 8,
+    "losses": 3,
+    "ties": 0
+   },
+   "pokemon": [
+    {
+     "identifier": "indeedee-female",
+     "name_zh": "爱管侍（雌性的样子）",
+     "item_en": "Rocky Helmet",
+     "item_zh": "凸凸头盔",
+     "ability_en": "Psychic Surge",
+     "ability_zh": "精神制造者",
+     "moves_en": [
+      "Follow Me",
+      "Psyshock",
+      "Helping Hand",
+      "Trick Room"
+     ],
+     "moves_zh": [
+      "看我嘛",
+      "精神冲击",
+      "帮助",
+      "戏法空间"
+     ],
+     "nature_en": "Relaxed",
+     "nature_zh": "悠闲"
+    },
+    {
+     "identifier": "regidrago",
+     "name_zh": "雷吉铎拉戈",
+     "item_en": "Life Orb",
+     "item_zh": "生命宝珠",
+     "ability_en": "Dragon's Maw",
+     "ability_zh": "龙颚",
+     "moves_en": [
+      "Dragon Energy",
+      "Draco Meteor",
+      "Earth Power",
+      "Protect"
+     ],
+     "moves_zh": [
+      "巨龙威能",
+      "流星群",
+      "大地之力",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小"
+    },
+    {
+     "identifier": "whimsicott",
+     "name_zh": "风妖精",
+     "item_en": "Focus Sash",
+     "item_zh": "气势披带",
+     "ability_en": "Prankster",
+     "ability_zh": "恶作剧之心",
+     "moves_en": [
+      "Moonblast",
+      "Encore",
+      "Tailwind",
+      "Protect"
+     ],
+     "moves_zh": [
+      "月亮之力",
+      "再来一次",
+      "顺风",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小"
+    },
+    {
+     "identifier": "sneasler",
+     "name_zh": "大狃拉",
+     "item_en": "Psychic Seed",
+     "item_zh": "精神种子",
+     "ability_en": "Unburden",
+     "ability_zh": "轻装",
+     "moves_en": [
+      "Close Combat",
+      "Dire Claw",
+      "Rock Tomb",
+      "Protect"
+     ],
+     "moves_zh": [
+      "近身战",
+      "克命爪",
+      "岩石封锁",
+      "守住"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    },
+    {
+     "identifier": "charizard-mega-y",
+     "name_zh": "超级喷火龙Ｙ",
+     "item_en": "Charizardite Y",
+     "item_zh": "喷火龙进化石Ｙ",
+     "ability_en": "Drought",
+     "ability_zh": "日照",
+     "moves_en": [
+      "Weather Ball",
+      "Heat Wave",
+      "Scorching Sands",
+      "Protect"
+     ],
+     "moves_zh": [
+      "气象球",
+      "热风",
+      "热沙大地",
+      "守住"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛",
+     "pre_mega_ability_en": "Blaze",
+     "pre_mega_ability_zh": "猛火"
+    },
+    {
+     "identifier": "metagross-mega",
+     "name_zh": "超级巨金怪",
+     "item_en": "Metagrossite",
+     "item_zh": "巨金怪进化石",
+     "ability_en": "Tough Claws",
+     "ability_zh": "硬爪",
+     "moves_en": [
+      "Steel Roller",
+      "Psychic Fangs",
+      "Stomping Tantrum",
+      "Protect"
+     ],
+     "moves_zh": [
+      "铁滚轮",
+      "精神之牙",
+      "跺脚",
+      "守住"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执",
+     "pre_mega_ability_en": "Clear Body",
+     "pre_mega_ability_zh": "恒净之躯"
+    }
+   ]
+  },
+  {
+   "id": "6afff366ada8eea1c94ce8ca:3",
+   "tournament": {
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
+   },
+   "player": "MichaelderBeste",
+   "country": "DE",
+   "placing": 4,
+   "record": {
+    "wins": 8,
+    "losses": 3,
+    "ties": 0
+   },
+   "pokemon": [
+    {
+     "identifier": "raichu-mega-y",
+     "name_zh": "超级雷丘 Y",
+     "item_en": "Raichunite Y",
+     "item_zh": "雷丘进化石Ｙ",
+     "ability_en": "No Guard",
+     "ability_zh": "无防守",
+     "moves_en": [
+      "Zap Cannon",
+      "Focus Blast",
+      "Fake Out",
+      "Protect"
+     ],
+     "moves_zh": [
+      "电磁炮",
+      "真气弹",
+      "击掌奇袭",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小",
+     "pre_mega_ability_en": "Lightning Rod",
+     "pre_mega_ability_zh": "避雷针"
+    },
+    {
+     "identifier": "armarouge",
+     "name_zh": "红莲铠骑",
+     "item_en": "Weakness Policy",
+     "item_zh": "弱点保险",
+     "ability_en": "Weak Armor",
+     "ability_zh": "碎裂铠甲",
+     "moves_en": [
+      "Armor Cannon",
+      "Heat Wave",
+      "Stored Power",
+      "Protect"
+     ],
+     "moves_zh": [
+      "铠农炮",
+      "热风",
+      "辅助力量",
+      "守住"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛"
+    },
+    {
+     "identifier": "terrakion",
+     "name_zh": "代拉基翁",
+     "item_en": "Life Orb",
+     "item_zh": "生命宝珠",
+     "ability_en": "Justified",
+     "ability_zh": "正义之心",
+     "moves_en": [
+      "Sacred Sword",
+      "Rock Slide",
+      "Quick Attack",
+      "Protect"
+     ],
+     "moves_zh": [
+      "圣剑",
+      "岩崩",
+      "电光一闪",
+      "守住"
+     ],
+     "nature_en": "Jolly",
+     "nature_zh": "爽朗"
+    },
+    {
+     "identifier": "primarina",
+     "name_zh": "西狮海壬",
+     "item_en": "Assault Vest",
+     "item_zh": "突击背心",
+     "ability_en": "Liquid Voice",
+     "ability_zh": "湿润之声",
+     "moves_en": [
+      "Hyper Voice",
+      "Moonblast",
+      "Hydro Cannon",
+      "Aqua Jet"
+     ],
+     "moves_zh": [
+      "巨声",
+      "月亮之力",
+      "加农水炮",
+      "水流喷射"
+     ],
+     "nature_en": "Quiet",
+     "nature_zh": "冷静"
+    },
+    {
+     "identifier": "salamence-mega",
+     "name_zh": "超级暴飞龙",
+     "item_en": "Salamencite",
+     "item_zh": "暴飞龙进化石",
+     "ability_en": "Aerilate",
+     "ability_zh": "飞行皮肤",
+     "moves_en": [
+      "Draco Meteor",
+      "Double-Edge",
+      "Earthquake",
+      "Protect"
+     ],
+     "moves_zh": [
+      "流星群",
+      "舍身冲撞",
+      "地震",
+      "守住"
+     ],
+     "nature_en": "Hasty",
+     "nature_zh": "急躁",
+     "pre_mega_ability_en": "Intimidate",
+     "pre_mega_ability_zh": "威吓"
+    },
+    {
+     "identifier": "maushold-family-of-four",
+     "name_zh": "一家鼠",
+     "item_en": "Focus Sash",
+     "item_zh": "气势披带",
+     "ability_en": "Friend Guard",
+     "ability_zh": "友情防守",
+     "moves_en": [
+      "Beat Up",
+      "Super Fang",
+      "Follow Me",
+      "Protect"
+     ],
+     "moves_zh": [
+      "围攻",
+      "愤怒门牙",
+      "看我嘛",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小"
+    }
+   ]
+  },
+  {
+   "id": "6afff366ada8eea1c94ce8ca:4",
+   "tournament": {
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
+   },
+   "player": "failandimprove",
+   "country": "SE",
+   "placing": 5,
+   "record": {
+    "wins": 8,
+    "losses": 2,
+    "ties": 0
+   },
+   "pokemon": [
+    {
+     "identifier": "basculegion-male",
+     "name_zh": "幽尾玄鱼",
+     "item_en": "Choice Scarf",
+     "item_zh": "讲究围巾",
+     "ability_en": "Adaptability",
+     "ability_zh": "适应力",
+     "moves_en": [
+      "Wave Crash",
+      "Last Respects",
+      "Aqua Jet",
+      "Flip Turn"
+     ],
+     "moves_zh": [
+      "波动冲",
+      "扫墓",
+      "水流喷射",
+      "快速折返"
+     ],
+     "nature_en": "Jolly",
+     "nature_zh": "爽朗"
+    },
+    {
+     "identifier": "floette-mega",
+     "name_zh": "超级花叶蒂",
+     "item_en": "Floettite",
+     "item_zh": "花叶蒂进化石",
+     "ability_en": "Fairy Aura",
+     "ability_zh": "妖精气场",
+     "moves_en": [
+      "Moonblast",
+      "Dazzling Gleam",
+      "Calm Mind",
+      "Protect"
+     ],
+     "moves_zh": [
+      "月亮之力",
+      "魔法闪耀",
+      "冥想",
+      "守住"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛",
+     "pre_mega_ability_en": "Flower Veil",
+     "pre_mega_ability_zh": "花幕"
+    },
+    {
+     "identifier": "raichu-mega-y",
+     "name_zh": "超级雷丘 Y",
+     "item_en": "Raichunite Y",
+     "item_zh": "雷丘进化石Ｙ",
+     "ability_en": "No Guard",
+     "ability_zh": "无防守",
+     "moves_en": [
+      "Zap Cannon",
+      "Focus Blast",
+      "Fake Out",
+      "Protect"
+     ],
+     "moves_zh": [
+      "电磁炮",
+      "真气弹",
+      "击掌奇袭",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小",
+     "pre_mega_ability_en": "Lightning Rod",
+     "pre_mega_ability_zh": "避雷针"
+    },
+    {
+     "identifier": "rillaboom",
+     "name_zh": "轰擂金刚猩",
+     "item_en": "Assault Vest",
+     "item_zh": "突击背心",
+     "ability_en": "Grassy Surge",
+     "ability_zh": "青草制造者",
+     "moves_en": [
+      "Wood Hammer",
+      "High Horsepower",
+      "Grassy Glide",
+      "Fake Out"
+     ],
+     "moves_zh": [
+      "木槌",
+      "十万马力",
+      "青草滑梯",
+      "击掌奇袭"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    },
+    {
+     "identifier": "incineroar",
+     "name_zh": "炽焰咆哮虎",
+     "item_en": "Sitrus Berry",
+     "item_zh": "文柚果",
+     "ability_en": "Intimidate",
+     "ability_zh": "威吓",
+     "moves_en": [
+      "Flare Blitz",
+      "Helping Hand",
+      "Parting Shot",
+      "Fake Out"
+     ],
+     "moves_zh": [
+      "闪焰冲锋",
+      "帮助",
+      "抛下狠话",
+      "击掌奇袭"
+     ],
+     "nature_en": "Impish",
+     "nature_zh": "淘气"
+    },
+    {
+     "identifier": "heatran",
+     "name_zh": "席多蓝恩",
+     "item_en": "Shuca Berry",
+     "item_zh": "腰木果",
+     "ability_en": "Flash Fire",
+     "ability_zh": "引火",
+     "moves_en": [
+      "Heat Wave",
+      "Earth Power",
+      "Flash Cannon",
+      "Protect"
+     ],
+     "moves_zh": [
+      "热风",
+      "大地之力",
+      "加农光炮",
+      "守住"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛"
+    }
+   ]
+  },
+  {
+   "id": "6afff366ada8eea1c94ce8ca:5",
+   "tournament": {
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
+   },
+   "player": "Shiun",
+   "country": "FI",
+   "placing": 6,
+   "record": {
+    "wins": 7,
+    "losses": 3,
+    "ties": 0
+   },
+   "pokemon": [
+    {
+     "identifier": "archaludon",
+     "name_zh": "铝钢桥龙",
+     "item_en": "Leftovers",
+     "item_zh": "吃剩的东西",
+     "ability_en": "Stamina",
+     "ability_zh": "持久力",
+     "moves_en": [
+      "Electro Shot",
+      "Dragon Pulse",
+      "Flash Cannon",
+      "Protect"
+     ],
+     "moves_zh": [
+      "电光束",
+      "龙之波动",
+      "加农光炮",
+      "守住"
+     ],
+     "nature_en": "Calm",
+     "nature_zh": "温和"
+    },
+    {
+     "identifier": "golisopod-mega",
+     "name_zh": "超级具甲武者",
+     "item_en": "Golisopite",
+     "item_zh": "具甲武者进化石",
+     "ability_en": "Tough Claws",
+     "ability_zh": "硬爪",
+     "moves_en": [
+      "Iron Head",
+      "Leech Life",
+      "Sucker Punch",
+      "Protect"
+     ],
+     "moves_zh": [
+      "铁头",
+      "汲取",
+      "突袭",
+      "守住"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执",
+     "pre_mega_ability_en": "Emergency Exit",
+     "pre_mega_ability_zh": "危险回避"
+    },
+    {
+     "identifier": "grimmsnarl",
+     "name_zh": "长毛巨魔",
+     "item_en": "Light Clay",
+     "item_zh": "光之黏土",
+     "ability_en": "Prankster",
+     "ability_zh": "恶作剧之心",
+     "moves_en": [
+      "Spirit Break",
+      "Light Screen",
+      "Reflect",
+      "Parting Shot"
+     ],
+     "moves_zh": [
+      "灵魂冲击",
+      "光墙",
+      "反射壁",
+      "抛下狠话"
+     ],
+     "nature_en": "Careful",
+     "nature_zh": "慎重"
+    },
+    {
+     "identifier": "politoed",
+     "name_zh": "蚊香蛙皇",
+     "item_en": "Sitrus Berry",
+     "item_zh": "文柚果",
+     "ability_en": "Drizzle",
+     "ability_zh": "降雨",
+     "moves_en": [
+      "Weather Ball",
+      "Ice Beam",
+      "Haze",
+      "Protect"
+     ],
+     "moves_zh": [
+      "气象球",
+      "冰冻光束",
+      "黑雾",
+      "守住"
+     ],
+     "nature_en": "Calm",
+     "nature_zh": "温和"
+    },
+    {
+     "identifier": "charizard-mega-y",
+     "name_zh": "超级喷火龙Ｙ",
+     "item_en": "Charizardite Y",
+     "item_zh": "喷火龙进化石Ｙ",
+     "ability_en": "Drought",
+     "ability_zh": "日照",
+     "moves_en": [
+      "Weather Ball",
+      "Heat Wave",
+      "Hurricane",
+      "Protect"
+     ],
+     "moves_zh": [
+      "气象球",
+      "热风",
+      "暴风",
+      "守住"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛",
+     "pre_mega_ability_en": "Blaze",
+     "pre_mega_ability_zh": "猛火"
+    },
+    {
+     "identifier": "garchomp",
+     "name_zh": "烈咬陆鲨",
+     "item_en": "Assault Vest",
+     "item_zh": "突击背心",
+     "ability_en": "Rough Skin",
+     "ability_zh": "粗糙皮肤",
+     "moves_en": [
+      "Stomping Tantrum",
+      "Dragon Claw",
+      "Rock Slide",
+      "Poison Jab"
+     ],
+     "moves_zh": [
+      "跺脚",
+      "龙爪",
+      "岩崩",
+      "毒击"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    }
+   ]
+  },
+  {
+   "id": "6afff366ada8eea1c94ce8ca:6",
+   "tournament": {
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
+   },
+   "player": "deluludondozo",
+   "country": "CL",
+   "placing": 7,
+   "record": {
+    "wins": 7,
+    "losses": 3,
+    "ties": 0
+   },
+   "pokemon": [
+    {
+     "identifier": "froslass-mega",
+     "name_zh": "超级雪妖女",
+     "item_en": "Froslassite",
+     "item_zh": "雪妖女进化石",
+     "ability_en": "Snow Warning",
+     "ability_zh": "降雪",
+     "moves_en": [
+      "Blizzard",
+      "Shadow Ball",
+      "Imprison",
+      "Protect"
+     ],
+     "moves_zh": [
+      "暴风雪",
+      "暗影球",
+      "封印",
+      "守住"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛",
+     "pre_mega_ability_en": "Cursed Body",
+     "pre_mega_ability_zh": "诅咒之躯"
+    },
+    {
+     "identifier": "glimmora-mega",
+     "name_zh": "超级晶光花",
+     "item_en": "Glimmoranite",
+     "item_zh": "晶光花进化石",
+     "ability_en": "Adaptability",
+     "ability_zh": "适应力",
+     "moves_en": [
+      "Sludge Bomb",
+      "Power Gem",
+      "Earth Power",
+      "Spiky Shield"
+     ],
+     "moves_zh": [
+      "污泥炸弹",
+      "力量宝石",
+      "大地之力",
+      "尖刺防守"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛",
+     "pre_mega_ability_en": "Toxic Debris",
+     "pre_mega_ability_zh": "毒满地"
+    },
+    {
+     "identifier": "regidrago",
+     "name_zh": "雷吉铎拉戈",
+     "item_en": "Life Orb",
+     "item_zh": "生命宝珠",
+     "ability_en": "Dragon's Maw",
+     "ability_zh": "龙颚",
+     "moves_en": [
+      "Dragon Energy",
+      "Draco Meteor",
+      "Earth Power",
+      "Protect"
+     ],
+     "moves_zh": [
+      "巨龙威能",
+      "流星群",
+      "大地之力",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小"
+    },
+    {
+     "identifier": "primarina",
+     "name_zh": "西狮海壬",
+     "item_en": "Choice Specs",
+     "item_zh": "讲究眼镜",
+     "ability_en": "Liquid Voice",
+     "ability_zh": "湿润之声",
+     "moves_en": [
+      "Hyper Voice",
+      "Moonblast",
+      "Hydro Cannon",
+      "Dazzling Gleam"
+     ],
+     "moves_zh": [
+      "巨声",
+      "月亮之力",
+      "加农水炮",
+      "魔法闪耀"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛"
+    },
+    {
+     "identifier": "whimsicott",
+     "name_zh": "风妖精",
+     "item_en": "Focus Sash",
+     "item_zh": "气势披带",
+     "ability_en": "Prankster",
+     "ability_zh": "恶作剧之心",
+     "moves_en": [
+      "Moonblast",
+      "Tailwind",
+      "Encore",
+      "Protect"
+     ],
+     "moves_zh": [
+      "月亮之力",
+      "顺风",
+      "再来一次",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小"
+    },
+    {
+     "identifier": "regieleki",
+     "name_zh": "雷吉艾勒奇",
+     "item_en": "Magnet",
+     "item_zh": "磁铁",
+     "ability_en": "Transistor",
+     "ability_zh": "电晶体",
+     "moves_en": [
+      "Thunderbolt",
+      "Volt Switch",
+      "Electroweb",
+      "Protect"
+     ],
+     "moves_zh": [
+      "十万伏特",
+      "伏特替换",
+      "电网",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小"
+    }
+   ]
+  },
+  {
+   "id": "6afff366ada8eea1c94ce8ca:7",
+   "tournament": {
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
+   },
+   "player": "Feis",
+   "country": "DE",
+   "placing": 8,
+   "record": {
+    "wins": 7,
+    "losses": 3,
+    "ties": 0
+   },
+   "pokemon": [
+    {
+     "identifier": "tatsugiri-droopy-mega",
+     "name_zh": "超级米立龙(下垂姿势)",
+     "item_en": "Tatsugirinite",
+     "item_zh": "米立龙进化石",
+     "ability_en": "Premium Grade",
+     "ability_zh": "特上",
+     "moves_en": [
+      "Draco Meteor",
+      "Muddy Water",
+      "Taunt",
+      "Protect"
+     ],
+     "moves_zh": [
+      "流星群",
+      "浊流",
+      "挑衅",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小",
+     "pre_mega_ability_en": "Commander",
+     "pre_mega_ability_zh": "发号施令"
+    },
+    {
+     "identifier": "dondozo",
+     "name_zh": "吃吼霸",
+     "item_en": "Leftovers",
+     "item_zh": "吃剩的东西",
+     "ability_en": "Unaware",
+     "ability_zh": "纯朴",
+     "moves_en": [
+      "Wave Crash",
+      "Body Press",
+      "Order Up",
+      "Protect"
+     ],
+     "moves_zh": [
+      "波动冲",
+      "扑击",
+      "上菜",
+      "守住"
+     ],
+     "nature_en": "Impish",
+     "nature_zh": "淘气"
+    },
+    {
+     "identifier": "rillaboom",
+     "name_zh": "轰擂金刚猩",
+     "item_en": "Assault Vest",
+     "item_zh": "突击背心",
+     "ability_en": "Grassy Surge",
+     "ability_zh": "青草制造者",
+     "moves_en": [
+      "Grassy Glide",
+      "Fake Out",
+      "U-turn",
+      "Wood Hammer"
+     ],
+     "moves_zh": [
+      "青草滑梯",
+      "击掌奇袭",
+      "急速折返",
+      "木槌"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    },
+    {
+     "identifier": "glimmora",
+     "name_zh": "晶光花",
+     "item_en": "Focus Sash",
+     "item_zh": "气势披带",
+     "ability_en": "Toxic Debris",
+     "ability_zh": "毒满地",
+     "moves_en": [
+      "Sludge Bomb",
+      "Mortal Spin",
+      "Earth Power",
+      "Spiky Shield"
+     ],
+     "moves_zh": [
+      "污泥炸弹",
+      "晶光转转",
+      "大地之力",
+      "尖刺防守"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小"
+    },
+    {
+     "identifier": "kingambit",
+     "name_zh": "仆刀将军",
+     "item_en": "Life Orb",
+     "item_zh": "生命宝珠",
+     "ability_en": "Defiant",
+     "ability_zh": "不服输",
+     "moves_en": [
+      "Kowtow Cleave",
+      "Protect",
+      "Swords Dance",
+      "Sucker Punch"
+     ],
+     "moves_zh": [
+      "仆刀",
+      "守住",
+      "剑舞",
+      "突袭"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    },
+    {
+     "identifier": "froslass-mega",
+     "name_zh": "超级雪妖女",
+     "item_en": "Froslassite",
+     "item_zh": "雪妖女进化石",
+     "ability_en": "Snow Warning",
+     "ability_zh": "降雪",
+     "moves_en": [
+      "Blizzard",
+      "Shadow Ball",
+      "Aurora Veil",
+      "Protect"
+     ],
+     "moves_zh": [
+      "暴风雪",
+      "暗影球",
+      "极光幕",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小",
+     "pre_mega_ability_en": "Cursed Body",
+     "pre_mega_ability_zh": "诅咒之躯"
+    }
+   ]
+  },
+  {
+   "id": "6afff366ada8eea1c94ce8ca:8",
+   "tournament": {
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
+   },
+   "player": "KB BUSH",
+   "country": "IT",
+   "placing": 9,
+   "record": {
+    "wins": 7,
+    "losses": 2,
+    "ties": 0
+   },
+   "pokemon": [
+    {
+     "identifier": "sneasler",
+     "name_zh": "大狃拉",
+     "item_en": "Psychic Seed",
+     "item_zh": "精神种子",
+     "ability_en": "Unburden",
+     "ability_zh": "轻装",
+     "moves_en": [
+      "Acrobatics",
+      "Close Combat",
+      "Rock Slide",
+      "Protect"
+     ],
+     "moves_zh": [
+      "杂技",
+      "近身战",
+      "岩崩",
+      "守住"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    },
+    {
+     "identifier": "indeedee-female",
+     "name_zh": "爱管侍（雌性的样子）",
+     "item_en": "Rocky Helmet",
+     "item_zh": "凸凸头盔",
+     "ability_en": "Psychic Surge",
+     "ability_zh": "精神制造者",
+     "moves_en": [
+      "Follow Me",
+      "Helping Hand",
+      "Psychic",
+      "Protect"
+     ],
+     "moves_zh": [
+      "看我嘛",
+      "帮助",
+      "精神强念",
       "守住"
      ],
      "nature_en": "Bold",
      "nature_zh": "大胆"
     },
     {
-     "identifier": "gliscor",
-     "name_zh": "天蝎王",
-     "item_en": "Psychic Seed",
-     "item_zh": "精神种子",
-     "ability_en": "Hyper Cutter",
-     "ability_zh": "怪力钳",
+     "identifier": "gengar-mega",
+     "name_zh": "超级耿鬼",
+     "item_en": "Gengarite",
+     "item_zh": "耿鬼进化石",
+     "ability_en": "Shadow Tag",
+     "ability_zh": "踩影",
      "moves_en": [
-      "High Horsepower",
-      "Acrobatics",
-      "Tailwind",
+      "Substitute",
+      "Shadow Ball",
+      "Sludge Bomb",
       "Protect"
      ],
      "moves_zh": [
-      "十万马力",
-      "杂技",
-      "顺风",
+      "替身",
+      "暗影球",
+      "污泥炸弹",
       "守住"
      ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小",
+     "pre_mega_ability_en": "Cursed Body",
+     "pre_mega_ability_zh": "诅咒之躯"
+    },
+    {
+     "identifier": "primarina",
+     "name_zh": "西狮海壬",
+     "item_en": "Choice Specs",
+     "item_zh": "讲究眼镜",
+     "ability_en": "Liquid Voice",
+     "ability_zh": "湿润之声",
+     "moves_en": [
+      "Hyper Voice",
+      "Dazzling Gleam",
+      "Moonblast",
+      "Haze"
+     ],
+     "moves_zh": [
+      "巨声",
+      "魔法闪耀",
+      "月亮之力",
+      "黑雾"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛"
+    },
+    {
+     "identifier": "volcarona",
+     "name_zh": "火神蛾",
+     "item_en": "Focus Sash",
+     "item_zh": "气势披带",
+     "ability_en": "Flame Body",
+     "ability_zh": "火焰之躯",
+     "moves_en": [
+      "Overheat",
+      "Rage Powder",
+      "Struggle Bug",
+      "Protect"
+     ],
+     "moves_zh": [
+      "过热",
+      "愤怒粉",
+      "虫之抵抗",
+      "守住"
+     ],
+     "nature_en": "Timid",
+     "nature_zh": "胆小"
+    },
+    {
+     "identifier": "metagross-mega",
+     "name_zh": "超级巨金怪",
+     "item_en": "Metagrossite",
+     "item_zh": "巨金怪进化石",
+     "ability_en": "Tough Claws",
+     "ability_zh": "硬爪",
+     "moves_en": [
+      "Steel Roller",
+      "Psychic Fangs",
+      "Body Press",
+      "Iron Head"
+     ],
+     "moves_zh": [
+      "铁滚轮",
+      "精神之牙",
+      "扑击",
+      "铁头"
+     ],
      "nature_en": "Adamant",
-     "nature_zh": "固执"
+     "nature_zh": "固执",
+     "pre_mega_ability_en": "Clear Body",
+     "pre_mega_ability_zh": "恒净之躯"
+    }
+   ]
+  },
+  {
+   "id": "6afff366ada8eea1c94ce8ca:9",
+   "tournament": {
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
+   },
+   "player": "Gkmplx_Leo",
+   "country": "DE",
+   "placing": 10,
+   "record": {
+    "wins": 7,
+    "losses": 2,
+    "ties": 0
+   },
+   "pokemon": [
+    {
+     "identifier": "flamigo",
+     "name_zh": "缠红鹤",
+     "item_en": "Focus Sash",
+     "item_zh": "气势披带",
+     "ability_en": "Scrappy",
+     "ability_zh": "胆量",
+     "moves_en": [
+      "Close Combat",
+      "Dual Wingbeat",
+      "Wide Guard",
+      "Detect"
+     ],
+     "moves_zh": [
+      "近身战",
+      "双翼",
+      "广域防守",
+      "看穿"
+     ],
+     "nature_en": "Jolly",
+     "nature_zh": "爽朗"
+    },
+    {
+     "identifier": "farigiraf",
+     "name_zh": "奇麒麟",
+     "item_en": "Sitrus Berry",
+     "item_zh": "文柚果",
+     "ability_en": "Armor Tail",
+     "ability_zh": "尾甲",
+     "moves_en": [
+      "Psychic",
+      "Thunderbolt",
+      "Trick Room",
+      "Protect"
+     ],
+     "moves_zh": [
+      "精神强念",
+      "十万伏特",
+      "戏法空间",
+      "守住"
+     ],
+     "nature_en": "Calm",
+     "nature_zh": "温和"
+    },
+    {
+     "identifier": "glimmora",
+     "name_zh": "晶光花",
+     "item_en": "Life Orb",
+     "item_zh": "生命宝珠",
+     "ability_en": "Toxic Debris",
+     "ability_zh": "毒满地",
+     "moves_en": [
+      "Sludge Bomb",
+      "Power Gem",
+      "Earth Power",
+      "Spiky Shield"
+     ],
+     "moves_zh": [
+      "污泥炸弹",
+      "力量宝石",
+      "大地之力",
+      "尖刺防守"
+     ],
+     "nature_en": "Modest",
+     "nature_zh": "内敛"
     },
     {
      "identifier": "charizard-mega-y",
@@ -605,55 +1479,14 @@
      "moves_en": [
       "Heat Wave",
       "Weather Ball",
-      "Ancient Power",
+      "Solar Beam",
       "Protect"
      ],
      "moves_zh": [
       "热风",
       "气象球",
-      "原始之力",
-      "守住"
-     ],
-     "nature_en": "Modest",
-     "nature_zh": "内敛",
-     "pre_mega_ability_en": "Solar Power",
-     "pre_mega_ability_zh": "太阳之力"
-    }
-   ]
-  },
-  {
-   "id": "6afa543ab2fccaf0272d39cd:2",
-   "tournament": {
-    "name": "Warm-up for LAIC! 🔥🔥🔥🔥Decode Store",
-    "date": "2026-11-16"
-   },
-   "player": "IcaroFix",
-   "country": "BR",
-   "placing": 3,
-   "record": {
-    "wins": 6,
-    "losses": 1,
-    "ties": 0
-   },
-   "pokemon": [
-    {
-     "identifier": "charizard-mega-y",
-     "name_zh": "超级喷火龙Ｙ",
-     "item_en": "Charizardite Y",
-     "item_zh": "喷火龙进化石Ｙ",
-     "ability_en": "Drought",
-     "ability_zh": "日照",
-     "moves_en": [
-      "Protect",
-      "Heat Wave",
-      "Solar Beam",
-      "Weather Ball"
-     ],
-     "moves_zh": [
-      "守住",
-      "热风",
       "日光束",
-      "气象球"
+      "守住"
      ],
      "nature_en": "Modest",
      "nature_zh": "内敛",
@@ -661,72 +1494,26 @@
      "pre_mega_ability_zh": "猛火"
     },
     {
-     "identifier": "glimmora",
-     "name_zh": "晶光花",
-     "item_en": "Life Orb",
-     "item_zh": "生命宝珠",
-     "ability_en": "Rough Skin",
-     "ability_zh": "粗糙皮肤",
+     "identifier": "primarina",
+     "name_zh": "西狮海壬",
+     "item_en": "Assault Vest",
+     "item_zh": "突击背心",
+     "ability_en": "Liquid Voice",
+     "ability_zh": "湿润之声",
      "moves_en": [
-      "Spiky Shield",
-      "Sludge Bomb",
-      "Power Gem",
-      "Earth Power"
+      "Hyper Voice",
+      "Hydro Cannon",
+      "Moonblast",
+      "Dazzling Gleam"
      ],
      "moves_zh": [
-      "尖刺防守",
-      "污泥炸弹",
-      "力量宝石",
-      "大地之力"
+      "巨声",
+      "加农水炮",
+      "月亮之力",
+      "魔法闪耀"
      ],
      "nature_en": "Modest",
      "nature_zh": "内敛"
-    },
-    {
-     "identifier": "staraptor-mega",
-     "name_zh": "超级姆克鹰",
-     "item_en": "Staraptite",
-     "item_zh": "姆克鹰进化石",
-     "ability_en": "Contrary",
-     "ability_zh": "唱反调",
-     "moves_en": [
-      "Protect",
-      "Brave Bird",
-      "Close Combat",
-      "Roost"
-     ],
-     "moves_zh": [
-      "守住",
-      "勇鸟猛攻",
-      "近身战",
-      "羽栖"
-     ],
-     "nature_en": "Jolly",
-     "nature_zh": "爽朗",
-     "pre_mega_ability_en": "Intimidate",
-     "pre_mega_ability_zh": "威吓"
-    },
-    {
-     "identifier": "garchomp",
-     "name_zh": "烈咬陆鲨",
-     "item_en": "Choice Scarf",
-     "item_zh": "讲究围巾",
-     "ability_en": "Rough Skin",
-     "ability_zh": "粗糙皮肤",
-     "moves_en": [
-      "Stomping Tantrum",
-      "Dragon Claw",
-      "Rock Slide",
-      "Earthquake"
-     ],
-     "moves_zh": [
-      "跺脚",
-      "龙爪",
-      "岩崩",
-      "地震"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
     },
     {
      "identifier": "whimsicott",
@@ -737,664 +1524,126 @@
      "ability_zh": "恶作剧之心",
      "moves_en": [
       "Moonblast",
+      "Fake Tears",
       "Tailwind",
-      "Encore",
-      "Charm"
-     ],
-     "moves_zh": [
-      "月亮之力",
-      "顺风",
-      "再来一次",
-      "撒娇"
-     ],
-     "nature_en": "Timid",
-     "nature_zh": "胆小"
-    },
-    {
-     "identifier": "indeedee-male",
-     "name_zh": "爱管侍",
-     "item_en": "Focus Sash",
-     "item_zh": "气势披带",
-     "ability_en": "Psychic Surge",
-     "ability_zh": "精神制造者",
-     "moves_en": [
-      "Protect",
-      "Expanding Force",
-      "Trick Room",
-      "Imprison"
-     ],
-     "moves_zh": [
-      "守住",
-      "广域战力",
-      "戏法空间",
-      "封印"
-     ],
-     "nature_en": "Timid",
-     "nature_zh": "胆小"
-    }
-   ]
-  },
-  {
-   "id": "6af176bdc931f53978d9707a:30",
-   "tournament": {
-    "name": "Sketch Academy Sunday Regulation M-C Tournament",
-    "date": "2026-11-16"
-   },
-   "player": "KMMULLER2020",
-   "country": "AU",
-   "placing": 3,
-   "record": {
-    "wins": 6,
-    "losses": 2,
-    "ties": 0
-   },
-   "pokemon": [
-    {
-     "identifier": "gengar-mega",
-     "name_zh": "超级耿鬼",
-     "item_en": "Gengarite",
-     "item_zh": "耿鬼进化石",
-     "ability_en": "Shadow Tag",
-     "ability_zh": "踩影",
-     "moves_en": [
-      "Protect",
-      "Perish Song",
-      "Shadow Ball",
-      "Sludge Bomb"
-     ],
-     "moves_zh": [
-      "守住",
-      "终焉之歌",
-      "暗影球",
-      "污泥炸弹"
-     ],
-     "nature_en": "Timid",
-     "nature_zh": "胆小",
-     "pre_mega_ability_en": "Cursed Body",
-     "pre_mega_ability_zh": "诅咒之躯"
-    },
-    {
-     "identifier": "incineroar",
-     "name_zh": "炽焰咆哮虎",
-     "item_en": "Sitrus Berry",
-     "item_zh": "文柚果",
-     "ability_en": "Intimidate",
-     "ability_zh": "威吓",
-     "moves_en": [
-      "Protect",
-      "Fake Out",
-      "Parting Shot",
-      "Flare Blitz"
-     ],
-     "moves_zh": [
-      "守住",
-      "击掌奇袭",
-      "抛下狠话",
-      "闪焰冲锋"
-     ],
-     "nature_en": "Relaxed",
-     "nature_zh": "悠闲"
-    },
-    {
-     "identifier": "rillaboom",
-     "name_zh": "轰擂金刚猩",
-     "item_en": "Eject Button",
-     "item_zh": "逃脱按键",
-     "ability_en": "Grassy Surge",
-     "ability_zh": "青草制造者",
-     "moves_en": [
-      "Protect",
-      "Fake Out",
-      "Grassy Glide",
-      "High Horsepower"
-     ],
-     "moves_zh": [
-      "守住",
-      "击掌奇袭",
-      "青草滑梯",
-      "十万马力"
-     ],
-     "nature_en": "Brave",
-     "nature_zh": "勇敢"
-    },
-    {
-     "identifier": "primarina",
-     "name_zh": "西狮海壬",
-     "item_en": "Leftovers",
-     "item_zh": "吃剩的东西",
-     "ability_en": "Liquid Voice",
-     "ability_zh": "湿润之声",
-     "moves_en": [
-      "Protect",
-      "Perish Song",
-      "Moonblast",
-      "Hyper Voice"
-     ],
-     "moves_zh": [
-      "守住",
-      "终焉之歌",
-      "月亮之力",
-      "巨声"
-     ],
-     "nature_en": "Modest",
-     "nature_zh": "内敛"
-    },
-    {
-     "identifier": "hippowdon",
-     "name_zh": "河马兽",
-     "item_en": "Soft Sand",
-     "item_zh": "柔软沙子",
-     "ability_en": "Sand Stream",
-     "ability_zh": "扬沙",
-     "moves_en": [
-      "Protect",
-      "Helping Hand",
-      "High Horsepower",
-      "Stone Edge"
-     ],
-     "moves_zh": [
-      "守住",
-      "帮助",
-      "十万马力",
-      "尖石攻击"
-     ],
-     "nature_en": "Brave",
-     "nature_zh": "勇敢"
-    },
-    {
-     "identifier": "kingambit",
-     "name_zh": "仆刀将军",
-     "item_en": "Life Orb",
-     "item_zh": "生命宝珠",
-     "ability_en": "Defiant",
-     "ability_zh": "不服输",
-     "moves_en": [
-      "Protect",
-      "Kowtow Cleave",
-      "Iron Head",
-      "Sucker Punch"
-     ],
-     "moves_zh": [
-      "守住",
-      "仆刀",
-      "铁头",
-      "突袭"
-     ],
-     "nature_en": "Brave",
-     "nature_zh": "勇敢"
-    }
-   ]
-  },
-  {
-   "id": "6afa543ab2fccaf0272d39cd:3",
-   "tournament": {
-    "name": "Warm-up for LAIC! 🔥🔥🔥🔥Decode Store",
-    "date": "2026-11-16"
-   },
-   "player": "Oyasumigab",
-   "country": "BR",
-   "placing": 4,
-   "record": {
-    "wins": 5,
-    "losses": 2,
-    "ties": 0
-   },
-   "pokemon": [
-    {
-     "identifier": "spiritomb",
-     "name_zh": "花岩怪",
-     "item_en": "Sitrus Berry",
-     "item_zh": "文柚果",
-     "ability_en": "Pressure",
-     "ability_zh": "压迫感",
-     "moves_en": [
-      "Trick Room",
-      "Dark Pulse",
-      "Will-O-Wisp",
-      "Destiny Bond"
-     ],
-     "moves_zh": [
-      "戏法空间",
-      "恶之波动",
-      "磷火",
-      "同命"
-     ],
-     "nature_en": "Bold",
-     "nature_zh": "大胆"
-    },
-    {
-     "identifier": "chimecho-mega",
-     "name_zh": "超级风铃铃",
-     "item_en": "Chimechite",
-     "item_zh": "风铃铃进化石",
-     "ability_en": "Levitate",
-     "ability_zh": "飘浮",
-     "moves_en": [
-      "Flash Cannon",
-      "Psychic",
-      "Recover",
-      "Trick Room"
-     ],
-     "moves_zh": [
-      "加农光炮",
-      "精神强念",
-      "自我再生",
-      "戏法空间"
-     ],
-     "nature_en": "Modest",
-     "nature_zh": "内敛",
-     "pre_mega_ability_en": "Levitate",
-     "pre_mega_ability_zh": "飘浮"
-    },
-    {
-     "identifier": "snorlax",
-     "name_zh": "卡比兽",
-     "item_en": "White Herb",
-     "item_zh": "白色香草",
-     "ability_en": "Thick Fat",
-     "ability_zh": "厚脂肪",
-     "moves_en": [
-      "Double-Edge",
-      "Protect",
-      "Encore",
-      "Crunch"
-     ],
-     "moves_zh": [
-      "舍身冲撞",
-      "守住",
-      "再来一次",
-      "咬碎"
-     ],
-     "nature_en": "Brave",
-     "nature_zh": "勇敢"
-    },
-    {
-     "identifier": "hatterene",
-     "name_zh": "布莉姆温",
-     "item_en": "Focus Sash",
-     "item_zh": "气势披带",
-     "ability_en": "Magic Bounce",
-     "ability_zh": "魔法镜",
-     "moves_en": [
-      "Dazzling Gleam",
-      "Psychic",
-      "Magic Powder",
-      "Trick Room"
-     ],
-     "moves_zh": [
-      "魔法闪耀",
-      "精神强念",
-      "魔法粉",
-      "戏法空间"
-     ],
-     "nature_en": "Quiet",
-     "nature_zh": "冷静"
-    },
-    {
-     "identifier": "mudsdale",
-     "name_zh": "重泥挽马",
-     "item_en": "Lum Berry",
-     "item_zh": "木子果",
-     "ability_en": "Own Tempo",
-     "ability_zh": "我行我素",
-     "moves_en": [
-      "Earthquake",
-      "High Horsepower",
-      "Protect",
-      "Body Press"
-     ],
-     "moves_zh": [
-      "地震",
-      "十万马力",
-      "守住",
-      "扑击"
-     ],
-     "nature_en": "Brave",
-     "nature_zh": "勇敢"
-    },
-    {
-     "identifier": "dragonite",
-     "name_zh": "快龙",
-     "item_en": "Yache Berry",
-     "item_zh": "番荔果",
-     "ability_en": "Inner Focus",
-     "ability_zh": "精神力",
-     "moves_en": [
-      "Fire Punch",
-      "Dragon Claw",
-      "Haze",
-      "Aerial Ace"
-     ],
-     "moves_zh": [
-      "火焰拳",
-      "龙爪",
-      "黑雾",
-      "燕返"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    }
-   ]
-  },
-  {
-   "id": "6af176bdc931f53978d9707a:31",
-   "tournament": {
-    "name": "Sketch Academy Sunday Regulation M-C Tournament",
-    "date": "2026-11-16"
-   },
-   "player": "Mario_Lemon",
-   "country": "IT",
-   "placing": 4,
-   "record": {
-    "wins": 5,
-    "losses": 3,
-    "ties": 0
-   },
-   "pokemon": [
-    {
-     "identifier": "alakazam-mega",
-     "name_zh": "超级胡地",
-     "item_en": "Alakazite",
-     "item_zh": "胡地进化石",
-     "ability_en": "Trace",
-     "ability_zh": "复制",
-     "moves_en": [
-      "Protect",
-      "Expanding Force",
-      "Focus Blast",
-      "Encore"
-     ],
-     "moves_zh": [
-      "守住",
-      "广域战力",
-      "真气弹",
-      "再来一次"
-     ],
-     "nature_en": "Modest",
-     "nature_zh": "内敛",
-     "pre_mega_ability_en": "Inner Focus",
-     "pre_mega_ability_zh": "精神力"
-    },
-    {
-     "identifier": "indeedee-female",
-     "name_zh": "爱管侍（雌性的样子）",
-     "item_en": "Rocky Helmet",
-     "item_zh": "凸凸头盔",
-     "ability_en": "Psychic Surge",
-     "ability_zh": "精神制造者",
-     "moves_en": [
-      "Follow Me",
-      "Psychic",
-      "Helping Hand",
-      "Trick Room"
-     ],
-     "moves_zh": [
-      "看我嘛",
-      "精神强念",
-      "帮助",
-      "戏法空间"
-     ],
-     "nature_en": "Relaxed",
-     "nature_zh": "悠闲"
-    },
-    {
-     "identifier": "kingambit",
-     "name_zh": "仆刀将军",
-     "item_en": "Focus Sash",
-     "item_zh": "气势披带",
-     "ability_en": "Defiant",
-     "ability_zh": "不服输",
-     "moves_en": [
-      "Low Kick",
-      "Kowtow Cleave",
-      "Sucker Punch",
-      "Iron Head"
-     ],
-     "moves_zh": [
-      "踢倒",
-      "仆刀",
-      "突袭",
-      "铁头"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    },
-    {
-     "identifier": "sneasler",
-     "name_zh": "大狃拉",
-     "item_en": "Psychic Seed",
-     "item_zh": "精神种子",
-     "ability_en": "Unburden",
-     "ability_zh": "轻装",
-     "moves_en": [
-      "Protect",
-      "Close Combat",
-      "Gunk Shot",
-      "Rock Slide"
-     ],
-     "moves_zh": [
-      "守住",
-      "近身战",
-      "垃圾射击",
-      "岩崩"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    },
-    {
-     "identifier": "charizard-mega-y",
-     "name_zh": "超级喷火龙Ｙ",
-     "item_en": "Charizardite Y",
-     "item_zh": "喷火龙进化石Ｙ",
-     "ability_en": "Drought",
-     "ability_zh": "日照",
-     "moves_en": [
-      "Protect",
-      "Heat Wave",
-      "Weather Ball",
-      "Solar Beam"
-     ],
-     "moves_zh": [
-      "守住",
-      "热风",
-      "气象球",
-      "日光束"
-     ],
-     "nature_en": "Modest",
-     "nature_zh": "内敛",
-     "pre_mega_ability_en": "Blaze",
-     "pre_mega_ability_zh": "猛火"
-    },
-    {
-     "identifier": "milotic",
-     "name_zh": "美纳斯",
-     "item_en": "Leftovers",
-     "item_zh": "吃剩的东西",
-     "ability_en": "Competitive",
-     "ability_zh": "好胜",
-     "moves_en": [
-      "Recover",
-      "Coil",
-      "Hypnosis",
-      "Muddy Water"
-     ],
-     "moves_zh": [
-      "自我再生",
-      "盘蜷",
-      "催眠术",
-      "浊流"
-     ],
-     "nature_en": "Calm",
-     "nature_zh": "温和"
-    }
-   ]
-  },
-  {
-   "id": "6af176bdc931f53978d9707a:32",
-   "tournament": {
-    "name": "Sketch Academy Sunday Regulation M-C Tournament",
-    "date": "2026-11-16"
-   },
-   "player": "monkeychese",
-   "country": null,
-   "placing": 5,
-   "record": {
-    "wins": 5,
-    "losses": 2,
-    "ties": 0
-   },
-   "pokemon": [
-    {
-     "identifier": "charizard-mega-y",
-     "name_zh": "超级喷火龙Ｙ",
-     "item_en": "Charizardite Y",
-     "item_zh": "喷火龙进化石Ｙ",
-     "ability_en": "Drought",
-     "ability_zh": "日照",
-     "moves_en": [
-      "Heat Wave",
-      "Weather Ball",
-      "Solar Beam",
       "Protect"
      ],
      "moves_zh": [
-      "热风",
-      "气象球",
-      "日光束",
+      "月亮之力",
+      "假哭",
+      "顺风",
       "守住"
      ],
      "nature_en": "Timid",
-     "nature_zh": "胆小",
-     "pre_mega_ability_en": "Blaze",
-     "pre_mega_ability_zh": "猛火"
-    },
+     "nature_zh": "胆小"
+    }
+   ]
+  },
+  {
+   "id": "6afff366ada8eea1c94ce8ca:10",
+   "tournament": {
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
+   },
+   "player": "Katiclus",
+   "country": "DE",
+   "placing": 11,
+   "record": {
+    "wins": 7,
+    "losses": 2,
+    "ties": 0
+   },
+   "pokemon": [
     {
-     "identifier": "hydreigon",
-     "name_zh": "三首恶龙",
-     "item_en": "Choice Scarf",
-     "item_zh": "讲究围巾",
+     "identifier": "latias-mega",
+     "name_zh": "超级拉帝亚斯",
+     "item_en": "Latiasite",
+     "item_zh": "拉帝亚斯进化石",
      "ability_en": "Levitate",
      "ability_zh": "飘浮",
      "moves_en": [
       "Draco Meteor",
-      "Dark Pulse",
-      "Snarl",
-      "Earth Power"
-     ],
-     "moves_zh": [
-      "流星群",
-      "恶之波动",
-      "大声咆哮",
-      "大地之力"
-     ],
-     "nature_en": "Modest",
-     "nature_zh": "内敛"
-    },
-    {
-     "identifier": "farigiraf",
-     "name_zh": "奇麒麟",
-     "item_en": "Sitrus Berry",
-     "item_zh": "文柚果",
-     "ability_en": "Armor Tail",
-     "ability_zh": "尾甲",
-     "moves_en": [
-      "Psychic",
-      "Thunderbolt",
-      "Helping Hand",
-      "Trick Room"
-     ],
-     "moves_zh": [
-      "精神强念",
-      "十万伏特",
-      "帮助",
-      "戏法空间"
-     ],
-     "nature_en": "Bold",
-     "nature_zh": "大胆"
-    },
-    {
-     "identifier": "sneasler",
-     "name_zh": "大狃拉",
-     "item_en": "White Herb",
-     "item_zh": "白色香草",
-     "ability_en": "Unburden",
-     "ability_zh": "轻装",
-     "moves_en": [
-      "Dire Claw",
-      "Close Combat",
-      "Fake Out",
+      "Mist Ball",
+      "Tailwind",
       "Protect"
      ],
      "moves_zh": [
-      "克命爪",
-      "近身战",
-      "击掌奇袭",
+      "流星群",
+      "薄雾球",
+      "顺风",
       "守住"
      ],
-     "nature_en": "Naive",
-     "nature_zh": "天真"
-    },
-    {
-     "identifier": "incineroar",
-     "name_zh": "炽焰咆哮虎",
-     "item_en": "Chople Berry",
-     "item_zh": "莲蒲果",
-     "ability_en": "Intimidate",
-     "ability_zh": "威吓",
-     "moves_en": [
-      "Flare Blitz",
-      "Darkest Lariat",
-      "Parting Shot",
-      "Fake Out"
-     ],
-     "moves_zh": [
-      "闪焰冲锋",
-      "ＤＤ金勾臂",
-      "抛下狠话",
-      "击掌奇袭"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
+     "nature_en": "Timid",
+     "nature_zh": "胆小",
+     "pre_mega_ability_en": "Levitate",
+     "pre_mega_ability_zh": "飘浮"
     },
     {
      "identifier": "basculegion-male",
      "name_zh": "幽尾玄鱼",
-     "item_en": "Life Orb",
-     "item_zh": "生命宝珠",
+     "item_en": "Choice Band",
+     "item_zh": "讲究头带",
      "ability_en": "Adaptability",
      "ability_zh": "适应力",
      "moves_en": [
       "Wave Crash",
-      "Protect",
+      "Flip Turn",
       "Last Respects",
       "Aqua Jet"
      ],
      "moves_zh": [
       "波动冲",
-      "守住",
+      "快速折返",
       "扫墓",
       "水流喷射"
      ],
      "nature_en": "Adamant",
      "nature_zh": "固执"
-    }
-   ]
-  },
-  {
-   "id": "6afa543ab2fccaf0272d39cd:4",
-   "tournament": {
-    "name": "Warm-up for LAIC! 🔥🔥🔥🔥Decode Store",
-    "date": "2026-11-16"
-   },
-   "player": "Vantaa",
-   "country": "BR",
-   "placing": 5,
-   "record": {
-    "wins": 4,
-    "losses": 2,
-    "ties": 0
-   },
-   "pokemon": [
+    },
+    {
+     "identifier": "lycanroc-dusk",
+     "name_zh": "鬃岩狼人（黄昏的样子）",
+     "item_en": "Focus Sash",
+     "item_zh": "气势披带",
+     "ability_en": "Tough Claws",
+     "ability_zh": "硬爪",
+     "moves_en": [
+      "Rock Slide",
+      "Close Combat",
+      "Accelerock",
+      "Protect"
+     ],
+     "moves_zh": [
+      "岩崩",
+      "近身战",
+      "冲岩",
+      "守住"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    },
+    {
+     "identifier": "kingambit",
+     "name_zh": "仆刀将军",
+     "item_en": "Assault Vest",
+     "item_zh": "突击背心",
+     "ability_en": "Defiant",
+     "ability_zh": "不服输",
+     "moves_en": [
+      "Kowtow Cleave",
+      "Iron Head",
+      "Sucker Punch",
+      "Low Kick"
+     ],
+     "moves_zh": [
+      "仆刀",
+      "铁头",
+      "突袭",
+      "踢倒"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    },
     {
      "identifier": "sneasler",
      "name_zh": "大狃拉",
@@ -1403,196 +1652,150 @@
      "ability_en": "Unburden",
      "ability_zh": "轻装",
      "moves_en": [
-      "Rock Tomb",
-      "Fake Out",
       "Close Combat",
-      "Dire Claw"
+      "Dire Claw",
+      "Rock Tomb",
+      "Protect"
      ],
      "moves_zh": [
-      "岩石封锁",
-      "击掌奇袭",
       "近身战",
-      "克命爪"
+      "克命爪",
+      "岩石封锁",
+      "守住"
      ],
      "nature_en": "Jolly",
      "nature_zh": "爽朗"
     },
     {
-     "identifier": "kingambit",
-     "name_zh": "仆刀将军",
-     "item_en": "Black Glasses",
-     "item_zh": "黑色眼镜",
-     "ability_en": "Defiant",
-     "ability_zh": "不服输",
+     "identifier": "meganium-mega",
+     "name_zh": "超级大竺葵",
+     "item_en": "Meganiumite",
+     "item_zh": "大竺葵进化石",
+     "ability_en": "Mega Sol",
+     "ability_zh": "超级日光",
      "moves_en": [
-      "Kowtow Cleave",
-      "Sucker Punch",
-      "Protect",
-      "Iron Head"
-     ],
-     "moves_zh": [
-      "仆刀",
-      "突袭",
-      "守住",
-      "铁头"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    },
-    {
-     "identifier": "salamence-mega",
-     "name_zh": "超级暴飞龙",
-     "item_en": "Salamencite",
-     "item_zh": "暴飞龙进化石",
-     "ability_en": "Aerilate",
-     "ability_zh": "飞行皮肤",
-     "moves_en": [
-      "Flamethrower",
-      "Hyper Voice",
-      "Draco Meteor",
+      "Solar Beam",
+      "Earth Power",
+      "Weather Ball",
       "Protect"
      ],
      "moves_zh": [
-      "喷射火焰",
-      "巨声",
-      "流星群",
-      "守住"
-     ],
-     "nature_en": "Timid",
-     "nature_zh": "胆小",
-     "pre_mega_ability_en": "Aerilate",
-     "pre_mega_ability_zh": "飞行皮肤"
-    },
-    {
-     "identifier": "charizard-mega-y",
-     "name_zh": "超级喷火龙Ｙ",
-     "item_en": "Charizardite Y",
-     "item_zh": "喷火龙进化石Ｙ",
-     "ability_en": "Drought",
-     "ability_zh": "日照",
-     "moves_en": [
-      "Protect",
-      "Heat Wave",
-      "Solar Beam",
-      "Weather Ball"
-     ],
-     "moves_zh": [
-      "守住",
-      "热风",
       "日光束",
-      "气象球"
+      "大地之力",
+      "气象球",
+      "守住"
      ],
      "nature_en": "Modest",
      "nature_zh": "内敛",
-     "pre_mega_ability_en": "Drought",
-     "pre_mega_ability_zh": "日照"
-    },
-    {
-     "identifier": "basculegion-male",
-     "name_zh": "幽尾玄鱼",
-     "item_en": "Life Orb",
-     "item_zh": "生命宝珠",
-     "ability_en": "Adaptability",
-     "ability_zh": "适应力",
-     "moves_en": [
-      "Last Respects",
-      "Protect",
-      "Aqua Jet",
-      "Wave Crash"
-     ],
-     "moves_zh": [
-      "扫墓",
-      "守住",
-      "水流喷射",
-      "波动冲"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    },
-    {
-     "identifier": "whimsicott",
-     "name_zh": "风妖精",
-     "item_en": "Focus Sash",
-     "item_zh": "气势披带",
-     "ability_en": "Prankster",
-     "ability_zh": "恶作剧之心",
-     "moves_en": [
-      "Protect",
-      "Encore",
-      "Tailwind",
-      "Moonblast"
-     ],
-     "moves_zh": [
-      "守住",
-      "再来一次",
-      "顺风",
-      "月亮之力"
-     ],
-     "nature_en": "Timid",
-     "nature_zh": "胆小"
+     "pre_mega_ability_en": "Leaf Guard",
+     "pre_mega_ability_zh": "叶子防守"
     }
    ]
   },
   {
-   "id": "6af176bdc931f53978d9707a:33",
+   "id": "6afff366ada8eea1c94ce8ca:11",
    "tournament": {
-    "name": "Sketch Academy Sunday Regulation M-C Tournament",
-    "date": "2026-11-16"
+    "name": "Alpensee Tour (Reg M-D) #87",
+    "date": "2026-12-09"
    },
-   "player": "Alexander Daly",
-   "country": "AU",
-   "placing": 6,
+   "player": "Ryum",
+   "country": "IT",
+   "placing": 12,
    "record": {
-    "wins": 5,
+    "wins": 7,
     "losses": 2,
     "ties": 0
    },
    "pokemon": [
     {
-     "identifier": "gholdengo",
-     "name_zh": "赛富豪",
-     "item_en": "Life Orb",
-     "item_zh": "生命宝珠",
-     "ability_en": "Good as Gold",
-     "ability_zh": "黄金之躯",
+     "identifier": "incineroar",
+     "name_zh": "炽焰咆哮虎",
+     "item_en": "Sitrus Berry",
+     "item_zh": "文柚果",
+     "ability_en": "Intimidate",
+     "ability_zh": "威吓",
      "moves_en": [
-      "Nasty Plot",
-      "Make It Rain",
-      "Shadow Ball",
+      "Flare Blitz",
+      "Parting Shot",
+      "Fake Out",
+      "Taunt"
+     ],
+     "moves_zh": [
+      "闪焰冲锋",
+      "抛下狠话",
+      "击掌奇袭",
+      "挑衅"
+     ],
+     "nature_en": "Careful",
+     "nature_zh": "慎重"
+    },
+    {
+     "identifier": "rillaboom",
+     "name_zh": "轰擂金刚猩",
+     "item_en": "Assault Vest",
+     "item_zh": "突击背心",
+     "ability_en": "Grassy Surge",
+     "ability_zh": "青草制造者",
+     "moves_en": [
+      "Wood Hammer",
+      "Grassy Glide",
+      "Fake Out",
+      "U-turn"
+     ],
+     "moves_zh": [
+      "木槌",
+      "青草滑梯",
+      "击掌奇袭",
+      "急速折返"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    },
+    {
+     "identifier": "basculegion-male",
+     "name_zh": "幽尾玄鱼",
+     "item_en": "Choice Scarf",
+     "item_zh": "讲究围巾",
+     "ability_en": "Adaptability",
+     "ability_zh": "适应力",
+     "moves_en": [
+      "Flip Turn",
+      "Wave Crash",
+      "Last Respects",
+      "Aqua Jet"
+     ],
+     "moves_zh": [
+      "快速折返",
+      "波动冲",
+      "扫墓",
+      "水流喷射"
+     ],
+     "nature_en": "Adamant",
+     "nature_zh": "固执"
+    },
+    {
+     "identifier": "floette-mega",
+     "name_zh": "超级花叶蒂",
+     "item_en": "Floettite",
+     "item_zh": "花叶蒂进化石",
+     "ability_en": "Fairy Aura",
+     "ability_zh": "妖精气场",
+     "moves_en": [
+      "Draining Kiss",
+      "Moonblast",
+      "Calm Mind",
       "Protect"
      ],
      "moves_zh": [
-      "诡计",
-      "淘金潮",
-      "暗影球",
+      "吸取之吻",
+      "月亮之力",
+      "冥想",
       "守住"
      ],
      "nature_en": "Modest",
-     "nature_zh": "内敛"
-    },
-    {
-     "identifier": "staraptor-mega",
-     "name_zh": "超级姆克鹰",
-     "item_en": "Staraptite",
-     "item_zh": "姆克鹰进化石",
-     "ability_en": "Contrary",
-     "ability_zh": "唱反调",
-     "moves_en": [
-      "Close Combat",
-      "Brave Bird",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_zh": [
-      "近身战",
-      "勇鸟猛攻",
-      "顺风",
-      "守住"
-     ],
-     "nature_en": "Jolly",
-     "nature_zh": "爽朗",
-     "pre_mega_ability_en": "Intimidate",
-     "pre_mega_ability_zh": "威吓"
+     "nature_zh": "内敛",
+     "pre_mega_ability_en": "Flower Veil",
+     "pre_mega_ability_zh": "花幕"
     },
     {
      "identifier": "raichu-mega-y",
@@ -1619,221 +1822,26 @@
      "pre_mega_ability_zh": "避雷针"
     },
     {
-     "identifier": "milotic",
-     "name_zh": "美纳斯",
-     "item_en": "Leftovers",
-     "item_zh": "吃剩的东西",
-     "ability_en": "Competitive",
-     "ability_zh": "好胜",
-     "moves_en": [
-      "Muddy Water",
-      "Hypnosis",
-      "Protect",
-      "Coil"
-     ],
-     "moves_zh": [
-      "浊流",
-      "催眠术",
-      "守住",
-      "盘蜷"
-     ],
-     "nature_en": "Calm",
-     "nature_zh": "温和"
-    },
-    {
-     "identifier": "rillaboom",
-     "name_zh": "轰擂金刚猩",
-     "item_en": "Miracle Seed",
-     "item_zh": "奇迹种子",
-     "ability_en": "Grassy Surge",
-     "ability_zh": "青草制造者",
-     "moves_en": [
-      "Fake Out",
-      "Grassy Glide",
-      "Wood Hammer",
-      "High Horsepower"
-     ],
-     "moves_zh": [
-      "击掌奇袭",
-      "青草滑梯",
-      "木槌",
-      "十万马力"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    },
-    {
-     "identifier": "arcanine-hisui",
-     "name_zh": "风速狗（洗翠的样子）",
-     "item_en": "Focus Sash",
-     "item_zh": "气势披带",
-     "ability_en": "Rock Head",
-     "ability_zh": "坚硬脑袋",
-     "moves_en": [
-      "Head Smash",
-      "Flare Blitz",
-      "Protect",
-      "Extreme Speed"
-     ],
-     "moves_zh": [
-      "双刃头锤",
-      "闪焰冲锋",
-      "守住",
-      "神速"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    }
-   ]
-  },
-  {
-   "id": "6afa543ab2fccaf0272d39cd:5",
-   "tournament": {
-    "name": "Warm-up for LAIC! 🔥🔥🔥🔥Decode Store",
-    "date": "2026-11-16"
-   },
-   "player": "Luc4zi",
-   "country": "BR",
-   "placing": 6,
-   "record": {
-    "wins": 3,
-    "losses": 3,
-    "ties": 0
-   },
-   "pokemon": [
-    {
-     "identifier": "charizard-mega-y",
-     "name_zh": "超级喷火龙Ｙ",
-     "item_en": "Charizardite Y",
-     "item_zh": "喷火龙进化石Ｙ",
-     "ability_en": "Drought",
-     "ability_zh": "日照",
-     "moves_en": [
-      "Heat Wave",
-      "Solar Beam",
-      "Weather Ball",
-      "Protect"
-     ],
-     "moves_zh": [
-      "热风",
-      "日光束",
-      "气象球",
-      "守住"
-     ],
-     "nature_en": "Modest",
-     "nature_zh": "内敛",
-     "pre_mega_ability_en": "Blaze",
-     "pre_mega_ability_zh": "猛火"
-    },
-    {
      "identifier": "sneasler",
      "name_zh": "大狃拉",
-     "item_en": "White Herb",
-     "item_zh": "白色香草",
+     "item_en": "Grassy Seed",
+     "item_zh": "青草种子",
      "ability_en": "Unburden",
      "ability_zh": "轻装",
      "moves_en": [
       "Close Combat",
       "Dire Claw",
-      "Rock Tomb",
-      "Protect"
+      "Protect",
+      "Acrobatics"
      ],
      "moves_zh": [
       "近身战",
       "克命爪",
-      "岩石封锁",
-      "守住"
+      "守住",
+      "杂技"
      ],
      "nature_en": "Adamant",
      "nature_zh": "固执"
-    },
-    {
-     "identifier": "kingambit",
-     "name_zh": "仆刀将军",
-     "item_en": "Chople Berry",
-     "item_zh": "莲蒲果",
-     "ability_en": "Defiant",
-     "ability_zh": "不服输",
-     "moves_en": [
-      "Kowtow Cleave",
-      "Iron Head",
-      "Sucker Punch",
-      "Low Kick"
-     ],
-     "moves_zh": [
-      "仆刀",
-      "铁头",
-      "突袭",
-      "踢倒"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    },
-    {
-     "identifier": "garchomp",
-     "name_zh": "烈咬陆鲨",
-     "item_en": "Life Orb",
-     "item_zh": "生命宝珠",
-     "ability_en": "Rough Skin",
-     "ability_zh": "粗糙皮肤",
-     "moves_en": [
-      "Earthquake",
-      "Dragon Claw",
-      "Rock Slide",
-      "Protect"
-     ],
-     "moves_zh": [
-      "地震",
-      "龙爪",
-      "岩崩",
-      "守住"
-     ],
-     "nature_en": "Jolly",
-     "nature_zh": "爽朗"
-    },
-    {
-     "identifier": "basculegion-male",
-     "name_zh": "幽尾玄鱼",
-     "item_en": "Mystic Water",
-     "item_zh": "神秘水滴",
-     "ability_en": "Adaptability",
-     "ability_zh": "适应力",
-     "moves_en": [
-      "Wave Crash",
-      "Last Respects",
-      "Aqua Jet",
-      "Protect"
-     ],
-     "moves_zh": [
-      "波动冲",
-      "扫墓",
-      "水流喷射",
-      "守住"
-     ],
-     "nature_en": "Adamant",
-     "nature_zh": "固执"
-    },
-    {
-     "identifier": "whimsicott",
-     "name_zh": "风妖精",
-     "item_en": "Focus Sash",
-     "item_zh": "气势披带",
-     "ability_en": "Prankster",
-     "ability_zh": "恶作剧之心",
-     "moves_en": [
-      "Moonblast",
-      "Encore",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_zh": [
-      "月亮之力",
-      "再来一次",
-      "顺风",
-      "守住"
-     ],
-     "nature_en": "Timid",
-     "nature_zh": "胆小"
     }
    ]
   }

@@ -30,7 +30,7 @@ python scripts/query.py find-move 嬉闹 --patch 2026-12-02
 
 `--patch` 可放在命令前或后。省略时，使用随 Skill 打包的最新补丁，本版为「M-D 新规则补丁」。`2026-12-02` 固定使用此补丁，`baseline` 回查这批平衡调整前的 Champions 数据。补丁适用于 Champions 各套规则。
 
-默认配套使用 M-D 规则视图和 M-D 新规则补丁。`--regulation` 选择 Champions 形态和学招的规则范围，`--patch` 选择平衡调整版本。随包赛事、官方实机天梯和 Showdown 月报使用各自标注的 M-C 快照。
+默认配套使用 M-D 规则视图和 M-D 新规则补丁。`--regulation` 选择 Champions 形态和学招的规则范围，`--patch` 选择平衡调整版本。随包赛事和官方实机天梯为 M-D，Showdown 月报为 M-C。
 
 被补丁实际影响的查询或计算结果会在对应实体信息上带 `balance_patch`，其中包含最近贡献补丁的 ID、名称、生效日和官方来源；`balance_changes` 逐项列出修改字段和值，并标明来源补丁。计算时，招式改动位于 `move_info`，显式启用的火力提升位于对应一方的 `attacker_info` / `defender_info`。新增学招在 `learnset` 中通过 `added_moves` 标明，在 `find-move` 命中项通过 `added_to_forms` 标明。没有受补丁影响的实体不显示补丁标记。查询使用的补丁版本应与计算使用的版本一致，回答时引用脚本返回的补丁来源。
 
@@ -72,7 +72,7 @@ python scripts/query.py meta [target] [--top N] [--online] [--source tournament|
                            [--tournament 名] [--stats [--placing-max N]] [--teammates 名]
 ```
 
-统一的环境情报查询入口。默认源（tournament）来自 pokecamp.cc 聚合的 Limitless 公开赛事统计。当前内置快照为 M-C、2026-10-16 至 2026-11-16；`--online` 的滚动窗口和日期可能变化。`--source ladder` / `showdown` 接入各自的天梯数据（见下文「--source 参数」）。
+统一的环境情报查询入口。默认源（tournament）来自 pokecamp.cc 聚合的 Limitless 公开赛事统计。当前内置快照为 M-D、2026-11-10 至 2026-12-10；`--online` 的滚动窗口和日期可能变化。`--source ladder` / `showdown` 接入各自的天梯数据（见下文「--source 参数」）。
 
 ### 智能推断规则
 
@@ -111,7 +111,7 @@ python scripts/query.py meta --teams --stats --pokemon <名>            # 道具
 python scripts/query.py meta --teams --teammates <名>                  # 队友共现排行
 ```
 
-当前内置的**全量队伍**（6,469 支；135 场赛事元数据中，134 场包含队伍数据，这 134 场的队伍详情齐全，缺失详情数为 0）已打包在 `data/teams_full.json.gz`，另有前 12 支轻量快照 `data/meta_teams.json`。首次全量查询自动派生本地 SQLite 索引（之后可离线查询）。
+当前内置的 **820 支队伍**来自 15 场 M-D 赛事，详情齐全。全量队伍打包在 `data/teams_full.json.gz`，前 12 支另存为轻量快照 `data/meta_teams.json`。首次全量查询会在本地生成 SQLite 索引。
 
 - **不带参数**：按赛事日期降序列出前 12 支队伍（与 pokecamp 赛事队伍页首页一致）。列表与 `meta --teams <N>` 详情同源同序（均来自本地 SQLite 索引），编号一一对应。
 - **`meta --teams <N>`**：全量列表按日期降序第 N 支的完整配置（每只宝可梦的道具、特性、4 个招式、性格，均为中英文双语）。
@@ -134,9 +134,9 @@ python scripts/query.py meta --source showdown --online  # 在线请求 Showdown
 
 | 源 | 性质 | 时效 | 使用率 | 单只详情 | 队伍查询 |
 |---|---|---|---|---|---|
-| `tournament`（默认） | Limitless 公开赛事统计 | 内置 M-C 快照：2026-10-16 至 2026-11-16（312 条使用率，135 场赛事，134 场含队伍详情，6,469 支队伍）；在线数据按滚动窗口返回 | ✅ 含胜率 | ✅（`--online` 可请求单只详情） | ✅ |
-| `ladder` / `ingame` | Pokémon Champions 官方实机排位 | 内置 M-C 快照截至 2026-11-16，data version `20261116083343008` | ❌ **仅名次**（`rank_only: true`；262 条；仅 `isMega=true` 且 `linkId` 明确指向对应非 Mega 形态的行合并，其他非 Mega 形态独立保留） | ✅ 配招/道具/特性/性格/努力为真实百分比（**需 `--online`**），队友仅名次 | ❌ |
-| `showdown` | Showdown 天梯月报（cutoff 1760） | M-C、`meta.month=2026-10`，`meta.raw_count=1,649,648` 个原始样本计数，蒸馏为 289 条宝可梦记录 | ✅ 无胜率 | ✅（**需 `--online`**） | ❌ |
+| `tournament`（默认） | Limitless 公开赛事统计 | 内置 M-D 快照，2026-11-10 至 2026-12-10（195 条使用率、15 场赛事、820 支队伍）；在线数据按滚动窗口返回 | ✅ 含胜率 | ✅（`--online` 可请求单只详情） | ✅ |
+| `ladder` / `ingame` | Pokémon Champions 官方实机排位 | 内置 M-D 快照截至 2026-12-10，data version `20261209233907614` | ❌ **仅名次**（`rank_only: true`；288 条；仅 `isMega=true` 且 `linkId` 明确指向对应非 Mega 形态的行合并，其他非 Mega 形态独立保留） | ✅ 配招/道具/特性/性格/努力为真实百分比（**需 `--online`**），队友仅名次 | ❌ |
+| `showdown` | Showdown 天梯月报（cutoff 1760） | M-C、`meta.month=2026-11`，`meta.raw_count=1,063,949` 个原始样本计数，蒸馏为 279 条宝可梦记录 | ✅ 无胜率 | ✅（**需 `--online`**） | ❌ |
 
 - 天梯源用 `--format singles|doubles` 切换单打/双打排行（默认 `doubles`，输出 `meta.format_note` 会注明当前赛制与切换方法）；对 tournament 源无效（limitless 仅双打）。
 - 天梯的在线请求按来源使用对应的规则与路由：`ingame` 读取官方实机排位源，`showdown` 读取 Showdown 月报源。两者的规则版本可能不同，以返回的 `meta.source_kind`、`meta.regulation` 和 Showdown 的 `meta.month` 为准；不要把一个来源的规则套到另一个来源。
@@ -174,7 +174,7 @@ python scripts/query.py meta 仆刀将军 --online                # 强制拉取
 python scripts/query.py meta --source ladder                  # 官方实机排位名次榜（双打，前 20）
 python scripts/query.py meta --source ladder --format singles # 官方实机排位单打名次榜
 python scripts/query.py meta --source ladder 仆刀将军 --online  # 仆刀将军官方天梯配招/道具/性格/努力
-python scripts/query.py meta --source showdown                # 捆绑 Showdown 月报（2026-10；月份见 meta.month）
+python scripts/query.py meta --source showdown                # 捆绑 Showdown 月报（2026-11；月份见 meta.month）
 python scripts/query.py meta --source showdown 仆刀将军 --online  # Showdown 月报口径的单只详情
 ```
 
